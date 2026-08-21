@@ -1,6 +1,6 @@
 # P25 Preview
 
-> **Preview only:** these screenshots show the intended P25 scanner experience. A live P25 decoder, system database, and talkgroup workflow are not yet a verified shipped OrcSDR feature. Do not rely on this page for public-safety monitoring.
+> **Status: Preview.** These screenshots show the intended P25 scanner experience. A live P25 decoder, system database, and talkgroup workflow are not yet a verified shipped OrcSDR feature. Do not rely on this page for public-safety monitoring.
 
 ## Planned monitor
 
@@ -31,3 +31,7 @@ The planned Program page is where a user-managed `P25.cfg` on the SD card would 
 ![P25 RF health screen](images/p25-rf-health.png)
 
 The planned health view would make signal quality and decoder health visible instead of hiding them behind a loading message.
+
+## Next: help shape it
+
+This page is here to make the direction visible, not to promise a finished receiver. If you have a useful P25 workflow, configuration need, or field-use story, [share it with the project](https://github.com/hardcoreerik/OrcSDR/issues/new).

@@ -1,21 +1,26 @@
-# OrcSDR Wiki
+# OrcSDR: radio freedom, without the laptop
 
-OrcSDR turns an **M5Stack Tab5** and an **RTL-SDR Blog V4** into a handheld radio. Plug in the SDR, start the Tab5, and use the touch dashboards to listen to FM, watch aircraft traffic, or passively monitor LoRa activity.
+OrcSDR started with a simple frustration: an SDR should not need a laptop, a bag of cables, and a desktop app every time you want to listen. It should be something you can pick up, turn on, and take outside.
 
-> OrcSDR is under active development. The screens shown here are real project screens, but not every dashboard is a finished live receiver. In particular, the P25 screens are a preview and are clearly marked as such.
+With an **M5Stack Tab5** and an **RTL-SDR Blog V4**, OrcSDR becomes that handheld radio: touch the screen, tune a station, see the signal, and hear what is around you.
 
 ![OrcSDR Home screen](images/home.png)
 
-## Start here
+## Your first radio moment
 
-1. Get the required hardware and start with [[Getting Started]].
-2. From the boot screen, wait until the **OrcSDR** button appears, then tap it.
-3. Open a dashboard from Home:
-   - [[FM Radio]] for broadcast radio and RDS.
-   - [[ADS-B Aircraft]] for 1090 MHz aircraft traffic.
-   - [[LoRa Monitor]] for receive-only mesh monitoring.
-   - [[P25 Preview]] to see the planned scanner workflow.
-   - [[Settings]] to change device preferences.
-4. If something is not working, see [[Troubleshooting]].
+1. Connect the SDR and a suitable antenna. [[Getting Started]] has the short checklist.
+2. From the boot screen, wait for **Ready**, then tap **OrcSDR**.
+3. Open [[FM Radio]], tune one familiar local station, and turn up the volume.
+4. You have your first win when you can hear the station and see its signal on the spectrum.
 
-The Home screen is a safe place to return to. It shows the last-used dashboards, live spectrum, waterfall, frequency, volume, and signal level.
+Home is your safe return point. It remembers the dashboards you used, shows the live spectrum and waterfall, and keeps the controls you need close by.
+
+## Explore when you are ready
+
+- **[[FM Radio]]** — **Ready to try.** Listen, tune, and read station text.
+- **[[ADS-B Aircraft]]** — **Experimental.** Watch 1090 MHz aircraft traffic; the screenshots use demo aircraft.
+- **[[LoRa Monitor]]** — **Experimental.** A receive-only view of compatible LoRa/Meshtastic traffic.
+- **[[P25 Preview]]** — **Preview.** The planned scanner experience, not a shipped live decoder.
+- **[[Settings]]** — **Experimental.** Device preferences and supporting tools that are still evolving.
+
+> OrcSDR is an honest evolving project. The screens are real, but the labels above tell you what you can try now and what is still taking shape. If something works beautifully—or does not—[share what you found](https://github.com/hardcoreerik/OrcSDR/issues/new).

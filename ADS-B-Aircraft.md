@@ -1,5 +1,7 @@
 # ADS-B Aircraft
 
+> **Status: Experimental.** ADS-B is for receiving aircraft broadcasts on 1090 MHz.
+
 ADS-B receives aircraft broadcasts on **1090 MHz**. Set your location in [[Settings]] so the radio can calculate range and bearing.
 
 > The screenshots use built-in demo aircraft so the pages are easy to understand. Live results depend on a 1090 MHz antenna, local air traffic, and receiver placement.
@@ -33,3 +35,7 @@ If Radar is empty, check Stats. It tells you whether the receiver is seeing Mode
 ![ADS-B settings screen](images/adsb-settings.png)
 
 Set receiver latitude, longitude, and radar range here. These settings affect the distance and bearing shown on Radar and Target.
+
+## Next: look at the sky
+
+Set your location, use a 1090 MHz antenna, and leave Radar open where it has a clear view of the sky. [Share your location, antenna, aircraft count, and a screenshot](https://github.com/hardcoreerik/OrcSDR/issues/new) to help improve the real-world experience.

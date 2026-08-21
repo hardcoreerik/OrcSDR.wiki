@@ -1,5 +1,7 @@
 # Troubleshooting
 
+Start with [[FM Radio]] and one strong local station. It is the fastest way to separate a general SDR or audio problem from a specialized feature problem.
+
 ## The SDR is not detected
 
 1. Shut down or power off the Tab5.

@@ -1,4 +1,4 @@
-# Getting Started
+# Getting Started: hear your first station
 
 ## What you need
 
@@ -8,17 +8,25 @@
 - A suitable antenna for what you want to receive
 - A microSD card if you want saved data or recordings
 
-## First run
+## Before you turn it on
 
-1. Install a current OrcSDR release on the Tab5. The supported firmware path is native ESP-IDF; PlatformIO is not supported.
-2. Keep the SDR unplugged while flashing, then connect it to the Tab5 USB Host port after the firmware is installed.
-3. Power on the Tab5. The splash screen loads the saved settings, Wi-Fi, and SDR host.
-4. Wait for **Ready**, tap **OrcSDR**, and you will arrive at Home.
-5. Choose the dashboard for the signal you want to receive.
+Connect the RTL-SDR Blog V4 to the Tab5 **USB Host** port and attach an antenna. For your first listen, an FM antenna or the antenna that came with the SDR is enough if you are near a strong local station.
+
+## First listen
+
+1. Power on the Tab5. The splash screen brings up saved settings and the SDR host.
+2. Wait for **Ready**, then tap **OrcSDR** to arrive at Home.
+3. Open [[FM Radio]].
+4. Use **Seek +** or **Seek −** to find a station, or enter a frequency you know.
+5. Raise the header volume. When you can hear the station and see a peak on the spectrum, OrcSDR is working.
 
 ## A good first test
 
-Use [[FM Radio]] first. A local FM broadcast station and its normal antenna are the quickest way to confirm the screen, SDR, audio, tuning, and spectrum are all working together.
+Use [[FM Radio]] first. A local FM broadcast station is the quickest way to confirm the screen, SDR, audio, tuning, and spectrum all work together.
+
+## Need to install or update firmware?
+
+Start with the project's [release page](https://github.com/hardcoreerik/OrcSDR/releases). Keep the SDR unplugged while flashing, then reconnect it to the USB Host port afterward. Native ESP-IDF is the supported firmware path; PlatformIO is not supported.
 
 ## A note about antennas
 

@@ -1,6 +1,8 @@
 # Settings
 
-Settings is where you change device-wide preferences. Change one thing at a time, then return to the radio dashboard to confirm it behaves as expected.
+> **Status: Experimental.** Settings is growing with the radio; change one thing at a time and confirm the result back on the dashboard.
+
+Settings is where you change device-wide preferences.
 
 ## Connectivity
 
@@ -49,3 +51,7 @@ Companion controls optional local companion and web-console features. They are o
 ![System settings](images/settings-system.png)
 
 System shows power, charge, USB, build, uptime, network, and SD status. Treat reboot, reset, export, and launcher actions carefully: they can interrupt an active listening session.
+
+## Next: tune the experience
+
+Start with location, volume, and display settings; then return to FM or ADS-B and confirm the change does what you expected. [Share a screenshot and the setting you changed](https://github.com/hardcoreerik/OrcSDR/issues/new) if something is confusing or especially useful.

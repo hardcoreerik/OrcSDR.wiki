@@ -1,6 +1,8 @@
 # LoRa Monitor
 
-LoRa Monitor is a **receive-only** monitor for compatible LoRa/Meshtastic traffic. It does not join a mesh or transmit.
+> **Status: Experimental, receive-only.** OrcSDR does not join a mesh or transmit.
+
+LoRa Monitor is a receive-only view of compatible LoRa/Meshtastic traffic.
 
 ## Overview
 
@@ -31,3 +33,7 @@ Map only draws a node after a verified position is received. It intentionally do
 ![LoRa RF health screen](images/lora-rf-health.png)
 
 RF Health shows whether monitoring is running, the selected region and frequency, counts, spectrum, and recent events. Check this page first when the monitor looks quiet.
+
+## Next: listen for your local mesh
+
+Match the region and receive settings to local traffic, then let Overview run. [Share your region, antenna, settings, and any verified reception](https://github.com/hardcoreerik/OrcSDR/issues/new)—empty screens are useful evidence too.
