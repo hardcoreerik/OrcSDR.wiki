@@ -15,6 +15,8 @@ Start with [[FM Radio]] and one strong local station. It is the fastest way to s
 - Raise the header volume.
 - Try a strong local FM station first.
 - Open FM RF Health and look for underruns or USB overruns.
+- If you need a deeper view, open [[RF Lab]] and check that the source is live
+  before recording a short session to SD.
 
 ## ADS-B is empty
 

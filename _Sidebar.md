@@ -7,9 +7,12 @@
 - [[LoRa Monitor]]
 - [[P25 Preview]]
 - [[Settings]]
+- [[RF Lab]]
+- [[RTL-SDR Driver]]
 - [[Troubleshooting]]
 
 ### Project
 
 - [Source code](https://github.com/hardcoreerik/OrcSDR)
+- [User guide](https://hardcoreerik.github.io/OrcSDR/)
 - [Releases](https://github.com/hardcoreerik/OrcSDR/releases)

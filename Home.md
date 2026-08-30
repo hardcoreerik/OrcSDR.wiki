@@ -22,5 +22,7 @@ Home is your safe return point. It remembers the dashboards you used, shows the 
 - **[[LoRa Monitor]]** — **Experimental.** A receive-only view of compatible LoRa/Meshtastic traffic.
 - **[[P25 Preview]]** — **Preview.** The planned scanner experience, not a shipped live decoder.
 - **[[Settings]]** — **Experimental.** Device preferences and supporting tools that are still evolving.
+- **[[RF Lab]]** — **Implemented test bench.** Inspect the live receiver path and save short measurement sessions to SD.
+- **[[RTL-SDR Driver]]** — The supported Blog V4 USB path and its current integration boundary.
 
 > OrcSDR is an honest evolving project. The screens are real, but the labels above tell you what you can try now and what is still taking shape. If something works beautifully—or does not—[share what you found](https://github.com/hardcoreerik/OrcSDR/issues/new).
