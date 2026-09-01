@@ -1,28 +1,34 @@
 # OrcSDR: radio freedom, without the laptop
 
-OrcSDR started with a simple frustration: an SDR should not need a laptop, a bag of cables, and a desktop app every time you want to listen. It should be something you can pick up, turn on, and take outside.
-
-With an **M5Stack Tab5** and an **RTL-SDR Blog V4**, OrcSDR becomes that handheld radio: touch the screen, tune a station, see the signal, and hear what is around you.
+OrcSDR turns an **M5Stack Tab5** and an **RTL-SDR Blog V4** into a handheld radio. Plug in the receiver, connect an antenna, and use the touch dashboards to tune FM, watch aircraft, monitor LoRa traffic, and explore the air around you—without carrying a laptop.
 
 ![OrcSDR Home screen](images/home.png)
 
 ## Your first radio moment
 
-1. Connect the SDR and a suitable antenna. [[Getting Started]] has the short checklist.
-2. From the boot screen, wait for **Ready**, then tap **OrcSDR**.
-3. Open [[FM Radio]], tune one familiar local station, and turn up the volume.
-4. You have your first win when you can hear the station and see its signal on the spectrum.
+1. Set up the Tab5 by following [[Getting Started]].
+2. Connect the RTL-SDR Blog V4 and a suitable antenna to the Tab5 USB Host port.
+3. From the boot screen, wait for **Ready**, then tap **OrcSDR**.
+4. Open [[FM Radio]], tune a familiar local station, and turn up the volume.
 
-Home is your safe return point. It remembers the dashboards you used, shows the live spectrum and waterfall, and keeps the controls you need close by.
+You have your first win when you can hear the station and see its signal on the spectrum. Home is the safe place to return to: it remembers recent dashboards and keeps the live spectrum, waterfall, frequency, and volume close by.
 
-## Explore when you are ready
+## What you can try today
 
-- **[[FM Radio]]** — **Ready to try.** Listen, tune, and read station text.
-- **[[ADS-B Aircraft]]** — **Experimental.** Watch 1090 MHz aircraft traffic; the screenshots use demo aircraft.
-- **[[LoRa Monitor]]** — **Experimental.** A receive-only view of compatible LoRa/Meshtastic traffic.
-- **[[P25 Preview]]** — **Preview.** The planned scanner experience, not a shipped live decoder.
-- **[[Settings]]** — **Experimental.** Device preferences and supporting tools that are still evolving.
+- **[[FM Radio]]** — **Implemented.** Listen, tune, and read station text.
+- **[[ADS-B Aircraft]]** — **Experimental.** Watch 1090 MHz aircraft traffic; live results depend on your antenna and location.
+- **[[LoRa Monitor]]** — **Experimental.** Receive-only monitoring of compatible LoRa and Meshtastic traffic.
+- **[[P25 Preview]]** — **Experimental.** Clear-voice trunking work; encrypted voice is not decoded.
+- **[[Settings]]** — **Implemented.** Device settings, with optional connectivity features still evolving.
 - **[[RF Lab]]** — **Implemented test bench.** Inspect the live receiver path and save short measurement sessions to SD.
 - **[[RTL-SDR Driver]]** — The supported Blog V4 USB path and its current integration boundary.
 
-> OrcSDR is an honest evolving project. The screens are real, but the labels above tell you what you can try now and what is still taking shape. If something works beautifully—or does not—[share what you found](https://github.com/hardcoreerik/OrcSDR/issues/new).
+## What is taking shape
+
+OrcSDR is continuing to harden the standalone radio while exploring **limited Wi-Fi analysis at 2.4 GHz**. We are also investigating Wi-Fi CSI with additional ESP32 nodes to learn what is practical for mesh experiments.
+
+This is early exploration, not a current downloadable receiver feature. The [repository feature-status guide](https://github.com/hardcoreerik/OrcSDR/blob/main/docs/user-guide/feature-status.md) remains the detailed source for what is implemented, experimental, deferred, or unavailable.
+
+## Help shape OrcSDR
+
+If something works beautifully—or does not—[share what you found](https://github.com/hardcoreerik/OrcSDR/issues/new). Include your Tab5 and SDR, antenna and band, what you expected, and what happened. Real-world reports help set the next priorities.

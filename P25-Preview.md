@@ -1,37 +1,31 @@
-# P25 Preview
+# P25
 
-> **Status: Preview.** These screenshots show the intended P25 scanner experience. A live P25 decoder, system database, and talkgroup workflow are not yet a verified shipped OrcSDR feature. Do not rely on this page for public-safety monitoring.
+> **Status: Experimental.** OrcSDR is working on clear-voice P25 trunking. Encrypted voice is not decoded, and real-world results depend on the programmed system, signal quality, and local radio conditions.
 
-## Planned monitor
+## Monitor
 
 ![P25 monitor screen](images/p25-monitor.png)
 
-The planned Monitor page shows a control channel, current voice grant, signal level, and controls for channel selection, survey, hold, skip, and next.
+Monitor shows the control channel, current voice grant, signal level, and controls for channel selection, survey, hold, skip, and next.
 
-## Planned spectrum
+## Spectrum
 
 ![P25 spectrum screen](images/p25-spectrum.png)
 
-The planned P25 spectrum page is for locating a strong control channel and tuning to it.
+Use the spectrum view to locate a strong control channel and tune to it.
 
-## Planned talkgroups
+## Talkgroups and programming
 
 ![P25 talkgroups screen](images/p25-talkgroups.png)
 
-This is the planned roster of talkgroups and scan choices for a programmed system.
+The Talkgroups view shows the scan choices for a programmed system. The Program view uses a user-managed `P25.cfg` on the SD card to identify a system and its control channels.
 
-## Planned programming
-
-![P25 program screen](images/p25-program.png)
-
-The planned Program page is where a user-managed `P25.cfg` on the SD card would identify a system and its control channels.
-
-## Planned health view
+## Health
 
 ![P25 RF health screen](images/p25-rf-health.png)
 
-The planned health view would make signal quality and decoder health visible instead of hiding them behind a loading message.
+The health view makes signal quality and decoder health visible while you test a system.
 
-## Next: help shape it
+## Help shape it
 
-This page is here to make the direction visible, not to promise a finished receiver. If you have a useful P25 workflow, configuration need, or field-use story, [share it with the project](https://github.com/hardcoreerik/OrcSDR/issues/new).
+If you have a useful P25 configuration, workflow, or field report, [share it with the project](https://github.com/hardcoreerik/OrcSDR/issues/new). Please do not rely on experimental software for critical monitoring.
