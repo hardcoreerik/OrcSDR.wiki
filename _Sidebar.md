@@ -9,6 +9,7 @@
 - [[Settings]]
 - [[RF Lab]]
 - [[RTL-SDR Driver]]
+- [[Serial Command Reference]]
 - [[Troubleshooting]]
 
 ### Project
