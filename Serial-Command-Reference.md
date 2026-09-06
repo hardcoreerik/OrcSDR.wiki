@@ -316,9 +316,16 @@ RTL_RDS_STATUS
 | `RTL_ADSB_START` | no | Starts the 1090 MHz ADS-B receive path and opens its default frequency. |
 | `RTL_ADSB_STOP` | no | Stops reception when ADS-B currently owns the radio. A call made in another band has no reply. |
 | `RTL_ADSB_LOCATION <latitude> <longitude>` | no | Validates decimal coordinates, persists them, and refreshes range/bearing calculations. Latitude must be -90..90 and longitude -180..180. |
-| `RTL_P25_STATUS` | no | Reports the active profile/site, control candidates and levels, frame/NID/TSBK health, identity, BER estimate, grant/follow state, voice counters, queue drops, stack margin, and worst processing times. |
+| `RTL_P25_STATUS` | no | Reports the active profile/site, control candidates and levels, selected demodulator, lock/timing/carrier diagnostics, frame/NID/TSBK health, identity, grant/follow state, voice counters, queue drops, stack margin, and worst processing times. |
+| `RTL_P25_MODULATION` | no | Reports the configured `auto`, `c4fm`, or `cqpsk` mode and the demodulator currently selected during acquisition. |
+| `RTL_P25_MODULATION AUTO\|C4FM\|CQPSK` | yes | Saves the selected Phase I demodulation mode and reacquires the active P25 receiver. `AUTO` evaluates both paths and chooses the one producing valid P25 traffic. |
+| `RTL_P25_ENCRYPTION_STATUS` | no | Reports the last validated LDU2 encryption algorithm/key identifiers and cumulative muted-frame and return-to-control counters. It does not decrypt protected traffic. |
 | `RTL_P25_SCAN` | yes | Opens P25 if needed and starts its configured control-channel survey. Poll `RTL_P25_STATUS` for progress. |
 | `RTL_P25_CONFIG_RELOAD` | yes | Reloads the SD-backed P25 configuration, cancels an active survey, and retunes/redraws the P25 screen when active. |
+| `RTL_P25_IQ_START` | yes | Starts a bounded one-MiB control-channel IQ capture. Voice following is paused so the recording contains no intentionally captured voice traffic. |
+| `RTL_P25_IQ_STATUS` | no | Reports capture state, byte limit, source frequency, sample rate, and the last saved SD path. |
+| `RTL_P25_IQ_STOP` | yes | Stops the P25 capture and saves it to the SD card in OrcSDR's ORCIQ CU8 format. |
+| `RTL_P25_REPLAY /orcsdr/<file>.orciq` | yes | Replays a compatible P25 control-channel capture through the selected demodulator. Stop the live radio first. Files outside `/orcsdr`, malformed headers, wrong formats/sample rates, and truncated data are rejected. |
 
 ## Recording (post-demod WAV capture)
 

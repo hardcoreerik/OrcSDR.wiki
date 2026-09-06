@@ -1,6 +1,6 @@
 # P25
 
-> **Status: Experimental.** OrcSDR is working on clear-voice P25 trunking. Encrypted voice is not decoded, and real-world results depend on the programmed system, signal quality, and local radio conditions.
+> **Status: Work in progress.** P25 Phase I clear voice is verified. OrcSDR detects and mutes encrypted calls but does not decrypt them. Wider system and simulcast compatibility remain in progress, and real-world results depend on the programmed system, signal quality, and local radio conditions.
 
 ## Monitor
 
@@ -24,8 +24,8 @@ The Talkgroups view shows the scan choices for a programmed system. The Program 
 
 ![P25 RF health screen](images/p25-rf-health.png)
 
-The health view makes signal quality and decoder health visible while you test a system.
+The health view shows signal quality, the configured and selected C4FM/CQPSK demodulator, lock quality, timing and carrier error, frame health, and decoder activity while you test a system.
 
 ## Help shape it
 
-If you have a useful P25 configuration, workflow, or field report, [share it with the project](https://github.com/hardcoreerik/OrcSDR/issues/new). Please do not rely on experimental software for critical monitoring.
+If you have a useful P25 configuration, workflow, or field report, [share it with the project](https://github.com/hardcoreerik/OrcSDR/issues/new). Please do not rely on work-in-progress software for critical monitoring.

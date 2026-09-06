@@ -18,7 +18,7 @@ You have your first win when you can hear the station and see its signal on the 
 - **[[FM Radio]]** — **Implemented.** Listen, tune, and read station text.
 - **[[ADS-B Aircraft]]** — **Experimental.** Watch 1090 MHz aircraft traffic; live results depend on your antenna and location.
 - **[[LoRa Monitor]]** — **Experimental.** Receive-only monitoring of compatible LoRa and Meshtastic traffic.
-- **[[P25 Preview]]** — **Experimental.** Clear-voice trunking work; encrypted voice is not decoded.
+- **[[P25 Preview]]** — **Work in progress.** Phase I clear voice is verified; encrypted calls are detected and muted while wider system compatibility is developed.
 - **[[Settings]]** — **Implemented.** Device settings, with optional connectivity features still evolving.
 - **[[RF Lab]]** — **Implemented test bench.** Inspect the live receiver path and save short measurement sessions to SD.
 - **[[RTL-SDR Driver]]** — The supported Blog V4 USB path and its current integration boundary.
