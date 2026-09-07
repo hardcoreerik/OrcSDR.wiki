@@ -6,7 +6,7 @@
 
 ![P25 monitor screen](images/p25-monitor.png)
 
-Monitor shows the control channel, current voice grant, signal level, and controls for channel selection, survey, hold, skip, and next.
+Monitor shows the control channel, current voice grant, signal level, and controls for channel selection, survey, hold, skip, and next. **SURVEY** changes to **STOP SURVEY** while it checks the active profile's control channels, and stopping restores the selected control channel. **HOLD** binds to the displayed talkgroup, or shows **HOLD NEXT** until the next eligible grant arrives.
 
 ## Spectrum
 
@@ -14,11 +14,13 @@ Monitor shows the control channel, current voice grant, signal level, and contro
 
 Use the spectrum view to locate a strong control channel and tune to it.
 
-## Talkgroups and programming
+## Talkgroups and systems
 
 ![P25 talkgroups screen](images/p25-talkgroups.png)
 
-The Talkgroups view shows the scan choices for a programmed system. The Program view uses a user-managed `P25.cfg` on the SD card to identify a system and its control channels.
+The Talkgroups view shows the scan choices for the active system. A clean installation has no Lane County or other location-specific default. The Systems view manages up to 16 profiles under `/orcsdr/p25/`, including selection, rename, import, export, confirmed deletion, and reload. An older `/orcsdr/P25.cfg` is imported once and preserved.
+
+Signed catalog packs may install one verified system profile after its source and redistribution rights are recorded. OrcSDR does not bundle RadioReference-derived data.
 
 ## Health
 

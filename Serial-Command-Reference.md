@@ -317,11 +317,17 @@ RTL_RDS_STATUS
 | `RTL_ADSB_STOP` | no | Stops reception when ADS-B currently owns the radio. A call made in another band has no reply. |
 | `RTL_ADSB_LOCATION <latitude> <longitude>` | no | Validates decimal coordinates, persists them, and refreshes range/bearing calculations. Latitude must be -90..90 and longitude -180..180. |
 | `RTL_P25_STATUS` | no | Reports the active profile/site, control candidates and levels, selected demodulator, lock/timing/carrier diagnostics, frame/NID/TSBK health, identity, grant/follow state, voice counters, queue drops, stack margin, and worst processing times. |
+| `RTL_P25_PROFILE_LIST` | no | Lists up to 16 installed P25 system profiles and marks the active profile. A clean installation returns an empty list. |
+| `RTL_P25_PROFILE_SELECT <id>` | yes | Validates and selects `/orcsdr/p25/<id>/profile.cfg`. |
+| `RTL_P25_PROFILE_IMPORT <path> <id>` | yes | Imports a version-1 or version-2 profile under a new safe ID, selects it, and preserves the source file. Duplicate IDs and decoded system/site identities are rejected. |
+| `RTL_P25_PROFILE_EXPORT <id> /orcsdr/exports/<file>` | yes | Exports a validated version-2 profile. Nested paths and destinations outside `/orcsdr/exports/` are rejected. |
+| `RTL_P25_PROFILE_RENAME <id> <name>` | yes | Changes the local system name while keeping its stable profile ID. |
+| `RTL_P25_PROFILE_DELETE <id> CONFIRM` | yes | Deletes the profile and its rollback/staging files. The literal confirmation is required. |
 | `RTL_P25_MODULATION` | no | Reports the configured `auto`, `c4fm`, or `cqpsk` mode and the demodulator currently selected during acquisition. |
 | `RTL_P25_MODULATION AUTO\|C4FM\|CQPSK` | yes | Saves the selected Phase I demodulation mode and reacquires the active P25 receiver. `AUTO` evaluates both paths and chooses the one producing valid P25 traffic. |
 | `RTL_P25_ENCRYPTION_STATUS` | no | Reports the last validated LDU2 encryption algorithm/key identifiers and cumulative muted-frame and return-to-control counters. It does not decrypt protected traffic. |
-| `RTL_P25_SCAN` | yes | Opens P25 if needed and starts its configured control-channel survey. Poll `RTL_P25_STATUS` for progress. |
-| `RTL_P25_CONFIG_RELOAD` | yes | Reloads the SD-backed P25 configuration, cancels an active survey, and retunes/redraws the P25 screen when active. |
+| `RTL_P25_SCAN` | yes | Opens P25 if needed and starts its configured control-channel survey. Poll `RTL_P25_STATUS` for `survey`, `hold`, `hold_tg`, `auto_follow`, and `encryption_skip`. Use `RTL_UI ACTION P25 SURVEY` to stop a running survey and restore the selected control channel. |
+| `RTL_P25_CONFIG_RELOAD` | yes | Reloads the active SD-backed profile, cancels an active survey, and retunes/redraws P25 only when a system is configured. |
 | `RTL_P25_IQ_START` | yes | Starts a bounded one-MiB control-channel IQ capture. Voice following is paused so the recording contains no intentionally captured voice traffic. |
 | `RTL_P25_IQ_STATUS` | no | Reports capture state, byte limit, source frequency, sample rate, and the last saved SD path. |
 | `RTL_P25_IQ_STOP` | yes | Stops the P25 capture and saves it to the SD card in OrcSDR's ORCIQ CU8 format. |
