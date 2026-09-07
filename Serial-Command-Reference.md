@@ -316,7 +316,10 @@ RTL_RDS_STATUS
 | `RTL_ADSB_START` | no | Starts the 1090 MHz ADS-B receive path and opens its default frequency. |
 | `RTL_ADSB_STOP` | no | Stops reception when ADS-B currently owns the radio. A call made in another band has no reply. |
 | `RTL_ADSB_LOCATION <latitude> <longitude>` | no | Validates decimal coordinates, persists them, and refreshes range/bearing calculations. Latitude must be -90..90 and longitude -180..180. |
-| `RTL_P25_STATUS` | no | Reports the active profile/site, control candidates and levels, selected demodulator, lock/timing/carrier diagnostics, frame/NID/TSBK health, identity, grant/follow state, voice counters, queue drops, stack margin, and worst processing times. |
+| `RTL_P25_STATUS` | no | Reports the active profile/site, control candidates and levels, selected demodulator, lock/timing/carrier diagnostics, frame/NID/TSBK health, identity, grant/follow state, Phase II band-plan/grant/probe counters, voice counters, queue drops, stack margin, heap, and worst processing times. |
+| `RTL_P25_PHASE2_STATUS` | no | Reports the last Phase II grant's carrier and slot plus the fixed-memory 6,000-symbol/s traffic burst detector. This is transport evidence; it does not claim Phase II MAC or audio decoding. |
+| `RTL_P25_PHASE2_TRACE` | no | Reports whether the diagnostic one-call Phase II transport probe is enabled. It is off by default. |
+| `RTL_P25_PHASE2_TRACE ON\|OFF` | yes | Enables or disables the diagnostic probe. A clear TDMA grant is tuned for up to three seconds, reported as synchronized or rejected, and returned to the control channel. Encrypted grants are reported but never probed for audio or decrypted. |
 | `RTL_P25_PROFILE_LIST` | no | Lists up to 16 installed P25 system profiles and marks the active profile. A clean installation returns an empty list. |
 | `RTL_P25_PROFILE_SELECT <id>` | yes | Validates and selects `/orcsdr/p25/<id>/profile.cfg`. |
 | `RTL_P25_PROFILE_IMPORT <path> <id>` | yes | Imports a version-1 or version-2 profile under a new safe ID, selects it, and preserves the source file. Duplicate IDs and decoded system/site identities are rejected. |
