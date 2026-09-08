@@ -6,6 +6,7 @@
 - [[ADS-B Aircraft]]
 - [[LoRa Monitor]]
 - [[P25 Preview]]
+- [[POCSAG Pager Monitor]]
 - [[Settings]]
 - [[RF Lab]]
 - [[RTL-SDR Driver]]
