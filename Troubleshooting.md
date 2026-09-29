@@ -23,7 +23,7 @@ Start with [[FM Radio]] and one strong local station. It is the fastest way to s
 - Use a 1090 MHz antenna, preferably with a clear view of the sky.
 - Set your receiver location in Settings.
 - Check ADS-B Stats for incoming Mode-S activity.
-- Remember the demo screenshots are not proof that aircraft are currently being received.
+- ADS-B is now live-only. Check CRC-valid messages and aircraft count, not signal level alone. Older demo images are not reception evidence.
 
 ## LoRa is empty
 
@@ -35,3 +35,11 @@ Start with [[FM Radio]] and one strong local station. It is the fastest way to s
 ## Before reporting a problem
 
 Note the dashboard, frequency, antenna, what you expected, and what happened. A photo of the relevant health screen is often more useful than a description alone.
+
+## Gain is disabled or reception distorts
+
+Check the receiver, band and route. Direct sampling bypasses tuner gain; RTL AGC is separate. On FM/AM, try SMART or reduce manual gain if clipping rises. Volume and Audio Boost cannot repair overloaded RF samples. See [[Gain and Shared Controls]].
+
+## Reception pauses during Wi-Fi work
+
+Wi-Fi scans and catalog operations can pause reception. Finish the operation and check again before treating it as an RF fault.

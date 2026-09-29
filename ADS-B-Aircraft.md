@@ -1,41 +1,34 @@
 # ADS-B Aircraft
 
-> **Status: Experimental.** ADS-B is for receiving aircraft broadcasts on 1090 MHz.
+Applies to the published [v0.3.0-beta.1 release](https://github.com/hardcoreerik/OrcSDR/releases/tag/v0.3.0-beta.1). Device screenshots below came from a PNG-capable build based on later `main` source; see [[Screenshot Catalog]].
 
-ADS-B receives aircraft broadcasts on **1090 MHz**. Set your location in [[Settings]] so the radio can calculate range and bearing.
+ADS-B receives live broadcasts on **1090 MHz**. Use a 1090 MHz antenna and set receiver location in [[Settings]] for range and bearing.
 
-> The screenshots use built-in demo aircraft so the pages are easy to understand. Live results depend on a 1090 MHz antenna, local air traffic, and receiver placement.
+| Page | What to look for |
+| --- | --- |
+| **Radar** | Aircraft with decoded positions; select a target for details |
+| **List** | Aircraft, including those without a usable position |
+| **Target** | Available callsign, altitude, speed, heading and position |
+| **Stats** | CRC-valid messages, aircraft count, receiver activity and drops |
 
-## Radar
+Location and radar range are global **Settings → Location and ADS-B** options, not a fifth ADS-B tab. Optional databases add metadata; unknown fields remain unknown.
 
-![ADS-B radar screen](images/adsb-radar.png)
+**The current dashboard is live-only.** The captures below show no aircraft at the time of capture; they do not imply that ADS-B reception was tested or failed. The Radar image is held locally because it shows the receiver's precise coordinates. An empty radar can coexist with received messages when positions have not yet been decoded.
 
-Radar puts your receiver in the center. Tap an aircraft to select it; the card shows its callsign, altitude, speed, range, and bearing.
+If empty, inspect Stats, check antenna and placement, and allow time for local traffic. Signal level alone does not establish decoding.
 
-## List
+## Screens on the Tab5
 
-![ADS-B list screen](images/adsb-list.png)
+These are actual 1280 × 720 Tab5 captures from 29 September 2026, using PNG-capable source `897c60a`. They show the interface, not proof of reception. **Live** and **demo** refer to capture mode; the source is newer than the published release binary. See [[Screenshot Catalog]] for file hashes and provenance.
 
-Use List when you want a table of nearby aircraft. Select a row to update the details card. **Lock** keeps one aircraft selected while others come and go.
+### List (live)
 
-## Target details
+![List view on Tab5, live capture](images/v0.3.0-beta.1/adsb-list.png)
 
-![ADS-B target screen](images/adsb-target.png)
+### Target (live)
 
-Target shows the currently selected aircraft in more detail: callsign, altitude, speed, heading, vertical rate, range, bearing, and position when available.
+![Target view on Tab5, live capture](images/v0.3.0-beta.1/adsb-target.png)
 
-## Stats
+### Stats (live)
 
-![ADS-B stats screen](images/adsb-stats.png)
-
-If Radar is empty, check Stats. It tells you whether the receiver is seeing Mode-S activity and how many messages are arriving.
-
-## ADS-B settings
-
-![ADS-B settings screen](images/adsb-settings.png)
-
-Set receiver latitude, longitude, and radar range here. These settings affect the distance and bearing shown on Radar and Target.
-
-## Next: look at the sky
-
-Set your location, use a 1090 MHz antenna, and leave Radar open where it has a clear view of the sky. [Share your location, antenna, aircraft count, and a screenshot](https://github.com/hardcoreerik/OrcSDR/issues/new) to help improve the real-world experience.
+![Stats view on Tab5, live capture](images/v0.3.0-beta.1/adsb-stats.png)

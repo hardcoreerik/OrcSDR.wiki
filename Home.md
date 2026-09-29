@@ -1,34 +1,43 @@
 # OrcSDR: radio freedom, without the laptop
 
-OrcSDR turns an **M5Stack Tab5** and an **RTL-SDR Blog V4** into a handheld radio. Plug in the receiver, connect an antenna, and use the touch dashboards to tune FM, watch aircraft, monitor LoRa traffic, and explore the air around you—without carrying a laptop.
+For the published [v0.3.0-beta.1 release](https://github.com/hardcoreerik/OrcSDR/releases/tag/v0.3.0-beta.1). Device screenshots below come from a PNG-capable build based on later `main` source; see [[Screenshot Catalog]] for provenance.
 
-![OrcSDR Home screen](images/home.png)
+OrcSDR turns an M5Stack Tab5 and a supported RTL-SDR into a portable, receive-only radio. Start with a suitable antenna and a familiar FM station.
 
-## Your first radio moment
+## Start here
 
-1. Set up the Tab5 by following [[Getting Started]].
-2. Connect the RTL-SDR Blog V4 and a suitable antenna to the Tab5 USB Host port.
-3. From the boot screen, wait for **Ready**, then tap **OrcSDR**.
-4. Open [[FM Radio]], tune a familiar local station, and turn up the volume.
+1. Follow [[Getting Started]] for the published package and setup.
+2. Finish startup checks, acknowledge OK, and open FM Radio from Home.
+3. Tune a known station, unmute and adjust header volume.
+4. Read [[Gain and Shared Controls]] before changing RF gain.
 
-You have your first win when you can hear the station and see its signal on the spectrum. Home is the safe place to return to: it remembers recent dashboards and keeps the live spectrum, waterfall, frequency, and volume close by.
+Home provides spectrum and waterfall, tuning controls, recent dashboards, Settings and the GAIN panel. Tap **ALL DASHBOARDS** to see the full menu shown below; use **NEXT** to reach its second page. A shortcut does not guarantee complete decoding support on every band.
 
-## What you can try today
+| Dashboard | Purpose |
+| --- | --- |
+| [[FM Radio]] | Broadcast FM, presets, stereo and RDS |
+| [[AM Radio]] | Broadcast AM, station finding and spectrum |
+| [[Shortwave]] | HF tuning, schedules, hunt, memories and logbook; experimental reception |
+| [[CB Radio]] | 40-channel AM/USB/LSB listening and scanning |
+| [[Weather and Other Bands]] | NOAA weather; Airband, Marine and Satellite limitations |
+| [[P25 Radio]] | Phase I monitoring and clear voice; Phase II audio unavailable |
+| [[ADS-B Aircraft]] | Live 1090 MHz broadcasts |
+| [[LoRa Monitor]] | Experimental LoRa/Meshtastic reception |
+| [[POCSAG Pager Monitor]] | Messages, IDs, signal health and session history |
+| [[Wi-Fi Survey]] | Access-point survey through the Tab5 wireless coprocessor |
+| [[RF Lab]] | Controls, measurements, records and visualizers |
+| [[Settings]] | Device settings, firmware status, data, maps and connectivity |
 
-- **[[FM Radio]]** — **Implemented.** Listen, tune, and read station text.
-- **[[ADS-B Aircraft]]** — **Experimental.** Watch 1090 MHz aircraft traffic; live results depend on your antenna and location.
-- **[[LoRa Monitor]]** — **Experimental.** Receive-only monitoring of compatible LoRa and Meshtastic traffic.
-- **[[P25 Preview]]** — **Work in progress.** Phase I clear voice is verified; encrypted calls are detected and muted while wider system compatibility is developed.
-- **[[Settings]]** — **Implemented.** Device settings, with optional connectivity features still evolving.
-- **[[RF Lab]]** — **Implemented test bench.** Inspect the live receiver path and save short measurement sessions to SD.
-- **[[RTL-SDR Driver]]** — The supported Blog V4 USB path and its current integration boundary.
+See [[RTL-SDR Driver]], [[Troubleshooting]] and [[Screenshot Catalog]]. The current Home and gain captures show this device's local network address, so they remain local. An empty live screen is normal when no signal is present; a populated illustration is not reception evidence.
 
-## What is taking shape
+## Screens on the Tab5
 
-OrcSDR is continuing to harden the standalone radio while exploring **limited Wi-Fi analysis at 2.4 GHz**. We are also investigating Wi-Fi CSI with additional ESP32 nodes to learn what is practical for mesh experiments.
+These are actual 1280 × 720 Tab5 captures from 29 September 2026, using PNG-capable source `897c60a`. They show the interface, not proof of reception. **Live** and **demo** refer to capture mode; the source is newer than the published release binary. See [[Screenshot Catalog]] for file hashes and provenance.
 
-This is early exploration, not a current downloadable receiver feature. The [repository feature-status guide](https://github.com/hardcoreerik/OrcSDR/blob/main/docs/user-guide/feature-status.md) remains the detailed source for what is implemented, experimental, deferred, or unavailable.
+### Dashboard menu · page 1 (live)
 
-## Help shape OrcSDR
+![Dashboard menu · page 1 view on Tab5, live capture](images/v0.3.0-beta.1/dashboard-menu.png)
 
-If something works beautifully—or does not—[share what you found](https://github.com/hardcoreerik/OrcSDR/issues/new). Include your Tab5 and SDR, antenna and band, what you expected, and what happened. Real-world reports help set the next priorities.
+### Dashboard menu · page 2 (live)
+
+![Dashboard menu · page 2 view on Tab5, live capture](images/v0.3.0-beta.1/dashboard-menu-page-2.png)

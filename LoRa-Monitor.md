@@ -1,39 +1,50 @@
 # LoRa Monitor
 
-> **Status: Experimental, receive-only.** OrcSDR does not join a mesh or transmit.
+Applies to the published [v0.3.0-beta.1 release](https://github.com/hardcoreerik/OrcSDR/releases/tag/v0.3.0-beta.1). Device screenshots below came from a PNG-capable build based on later `main` source; see [[Screenshot Catalog]].
 
-LoRa Monitor is a receive-only view of compatible LoRa/Meshtastic traffic.
+The LoRa dashboard is an experimental receive and analysis surface.
 
-## Overview
+- **Overview** shows a LoRa-focused 500 kHz spectrum, the selected 250 kHz channel
+  edges, a stable noise-relative waterfall, signal strength in dBFS, capture
+  controls, and recent traffic. **Scan Band** briefly surveys up to 14
+  evenly spaced channel centers, shows its three strongest readings, and restores
+  the selected channel. These readings are not calibrated dBm or packet detections.
+- **Nodes** lists received sender records; missing fields remain unknown.
+- **Traffic** retains bounded receive events and packet details. Message rows show
+  the fixed UTC receipt timestamp and repaint only when content changes. Packet
+  Details adds monotonic age and updates it once per second. **TIME NOT SET** is
+  shown when UTC was unavailable. The
+  event list uses the full panel width for readable timestamps and messages.
+  Its upper toolbar switches between messages and retained packet details,
+  saves the recent log, changes the filter, or clears the in-memory events.
+- **Map** plots positions only when a packet contains usable coordinates.
+- **RF Health** reports receiver rate, drops, capture/log state, and decoder readiness.
 
-![LoRa overview screen](images/lora-overview.png)
+LoRa packet capture and Meshtastic interpretation depend on the selected spreading factor, bandwidth, channel, and keys. OrcSDR does not transmit from these pages.
 
-Overview shows the receive frequency, spreading factor, bandwidth, and recently verified traffic. Use **Scan band** to look for activity; use **SD log** only when you want to save received records.
 
-## Nodes
+The five current views appear below. They were empty of verified traffic during this capture, which is not a decoder failure by itself.
 
-![LoRa nodes screen](images/lora-nodes.png)
+## Screens on the Tab5
 
-Nodes lists radios the decoder has actually verified. An empty page simply means no verified node has been received yet.
+These are actual 1280 × 720 Tab5 captures from 29 September 2026, using PNG-capable source `897c60a`. They show the interface, not proof of reception. **Live** and **demo** refer to capture mode; the source is newer than the published release binary. See [[Screenshot Catalog]] for file hashes and provenance.
 
-## Traffic
+### Overview (live)
 
-![LoRa traffic screen](images/lora-traffic.png)
+![Overview view on Tab5, live capture](images/v0.3.0-beta.1/lora-overview.png)
 
-Traffic is the message log. Choose a source, filter by type, view raw data when needed, or export a log.
+### Nodes (live)
 
-## Map
+![Nodes view on Tab5, live capture](images/v0.3.0-beta.1/lora-nodes.png)
 
-![LoRa map screen](images/lora-map.png)
+### Traffic (live)
 
-Map only draws a node after a verified position is received. It intentionally does not download public map tiles. An empty map is normal until position data arrives.
+![Traffic view on Tab5, live capture](images/v0.3.0-beta.1/lora-traffic.png)
 
-## RF Health
+### Map (live)
 
-![LoRa RF health screen](images/lora-rf-health.png)
+![Map view on Tab5, live capture](images/v0.3.0-beta.1/lora-map.png)
 
-RF Health shows whether monitoring is running, the selected region and frequency, counts, spectrum, and recent events. Check this page first when the monitor looks quiet.
+### Rf Health (live)
 
-## Next: listen for your local mesh
-
-Match the region and receive settings to local traffic, then let Overview run. [Share your region, antenna, settings, and any verified reception](https://github.com/hardcoreerik/OrcSDR/issues/new)—empty screens are useful evidence too.
+![Rf Health view on Tab5, live capture](images/v0.3.0-beta.1/lora-rf-health.png)

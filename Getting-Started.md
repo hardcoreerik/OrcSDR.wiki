@@ -1,35 +1,35 @@
-# Getting Started: hear your first station
+# Getting Started
+
+This guide covers the published [v0.3.0-beta.1 release](https://github.com/hardcoreerik/OrcSDR/releases/tag/v0.3.0-beta.1) for the M5Stack Tab5.
 
 ## What you need
 
-- M5Stack Tab5
-- RTL-SDR Blog V4
-- USB connection from the Tab5 USB Host port to the SDR
-- A suitable antenna for what you want to receive
-- A Windows PC with ESP-IDF 5.5.4 to build and flash the Tab5
+- M5Stack Tab5, stable power and a supported RTL-SDR.
+- USB connection to the Tab5 **USB Host** port.
+- A suitable antenna; start with broadcast FM.
+- A microSD card for profiles, databases and recordings. Basic FM listening does not require one.
 
-## Install and flash
+## Install without losing saved settings (Windows)
 
-1. Install ESP-IDF 5.5.4 and clone [OrcSDR](https://github.com/hardcoreerik/OrcSDR). Keep the RTL-SDR disconnected while flashing.
-2. Follow the repository’s [Tab5 ESP-Hosted 3.0.6 migration guide](https://github.com/hardcoreerik/OrcSDR/blob/main/docs/user-guide/tab5-esp-hosted-3-migration.md). It is the current source for the matching C6 firmware, native build, and app-only flash command.
-3. Connect the RTL-SDR Blog V4 and antenna to the Tab5 USB Host port after the P4 application is installed.
+1. Download `OrcSDR-Tab5-v0.3.0-beta.1-installer-windows-amd64.zip` from the [release page](https://github.com/hardcoreerik/OrcSDR/releases/tag/v0.3.0-beta.1) and extract the whole ZIP.
+2. Connect the powered-on Tab5 to your PC with a USB-C data cable.
+3. Run `install.bat` from the extracted folder. If several Espressif devices are connected, choose the Tab5's port.
+4. Wait for **DONE** and the automatic restart. The installer verifies the files and chip, then writes the program without erasing the settings area or the C6 radio.
 
-The Tab5 C6 must use matching ESP-Hosted **3.0.6** firmware. A normal P4 application flash does not update it. PlatformIO and the Arduino IDE are not supported OrcSDR build or flash paths. The older `install-orcsdr.ps1` script is for historical 2.12.6 releases, not the current 3.0.6 acceptance path.
+**M5Burner resets saved settings on this release**, even when its erase option is off. If you use M5Burner, record your Wi-Fi details, location and display preferences first. See the release page for its installation instructions.
+
+After installation, open **Settings → Firmware & Updates**. The P4 host and C6 coprocessor should both report ESP-Hosted **3.0.6**. Follow the on-device update instructions if they do not match; the Windows installer does not write C6 directly.
+
+For source builds, follow the native ESP-IDF [migration guide](https://github.com/hardcoreerik/OrcSDR/blob/1d1bf64bce9d874b1b58ae9690ea9c6540b69ab6/docs/user-guide/tab5-esp-hosted-3-migration.md). PlatformIO and Arduino IDE are not supported build paths.
 
 ## First listen
 
-1. Power on the Tab5 and wait for **Ready**.
-2. Tap **OrcSDR** to arrive at Home.
-3. Open [[FM Radio]].
-4. Use **Seek +** or **Seek −** to find a station, or enter a frequency you know.
-5. Raise the header volume. When you can hear the station and see a peak on the spectrum, OrcSDR is working.
+1. Attach receiver and antenna.
+2. Let startup checks finish and acknowledge **OK**. Missing SD, network or receiver should still reach the button after checks time out.
+3. Open **FM RADIO** from Home.
+4. Enter a familiar frequency or use seek.
+5. Unmute and raise header volume. Try SMART gain initially when available.
 
-## A good first test
+The release starts reception when a supported receiver is attached after startup. A dashboard opening does not prove the receiver can tune its band.
 
-Use [[FM Radio]] first. A local FM broadcast station is the quickest way to confirm the screen, SDR, audio, tuning, and spectrum all work together.
-
-## A note about antennas and power
-
-The nearest antenna is rarely ideal for every band. Use an FM antenna for FM, a 1090 MHz antenna for ADS-B, and an antenna matched to your local LoRa band for LoRa. Better placement and antenna choice usually matter more than changing settings.
-
-Use a stable power source. After flashing, unplug the PC USB Serial/JTAG cable before regular use; leaving it attached can cause a brownout under Wi-Fi and RTL load.
+See [[Gain and Shared Controls]], [[RTL-SDR Driver]] and [[Troubleshooting]].

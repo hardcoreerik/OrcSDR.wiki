@@ -1,5 +1,7 @@
 # POCSAG Pager Monitor
 
+The populated pictures and test results below document an earlier controlled test. Current empty-state device captures appear at the end and are indexed in [[Screenshot Catalog]]. Session messages remain RAM-only.
+
 > **Status: verified in a controlled in-house test.** OrcSDR Tab5 decodes the
 > tested POCSAG 1200 transmission at 433.920 MHz. Field reception depends on
 > local paging systems, modulation, signal quality, and applicable regulations.
@@ -115,7 +117,7 @@ messages. Capture and replay isolated three contributing issues:
 The decoder now uses bounded single-precision boxcar sums, discriminates before
 the final reduction to 38.4 kS/s, centers carrier offset, and makes one-sample
 symbol-boundary corrections. The host test suite covers both polarities,
-arbitrary phase, ±6 kHz and ±13.5 kHz offsets, and ±1% symbol clock error.
+arbitrary phase, Â±6 kHz and Â±13.5 kHz offsets, and Â±1% symbol clock error.
 
 This implementation was developed independently. The Flipper project was read
 only to compare observable protocol behavior and test parameters; no Flipper
@@ -137,3 +139,29 @@ message confirmation are separate evidence:
 This is a successful test of the stated 433.920 MHz / 1200 baud setup. It does
 not establish sensitivity, long-term reliability, or live 512/2400 baud
 acceptance.
+
+## Screens on the Tab5
+
+These are actual 1280 × 720 Tab5 captures from 29 September 2026, using PNG-capable source `897c60a`. They show the interface, not proof of reception. **Live** and **demo** refer to capture mode; the source is newer than the published release binary. See [[Screenshot Catalog]] for file hashes and provenance.
+
+These current empty-state captures differ from the older controlled-transmission pictures above.
+
+### Live (live)
+
+![Live view on Tab5, live capture](images/v0.3.0-beta.1/pocsag-live.png)
+
+### Ids (live)
+
+![Ids view on Tab5, live capture](images/v0.3.0-beta.1/pocsag-ids.png)
+
+### Signal (live)
+
+![Signal view on Tab5, live capture](images/v0.3.0-beta.1/pocsag-signal.png)
+
+### Activity (live)
+
+![Activity view on Tab5, live capture](images/v0.3.0-beta.1/pocsag-activity.png)
+
+### Session (live)
+
+![Session view on Tab5, live capture](images/v0.3.0-beta.1/pocsag-session.png)

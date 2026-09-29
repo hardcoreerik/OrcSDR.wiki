@@ -2,16 +2,26 @@
 
 - [[Home]]
 - [[Getting Started]]
+- [[Gain and Shared Controls]]
 - [[FM Radio]]
+- [[AM Radio]]
+- [[Shortwave]]
+- [[CB Radio]]
+- [[Weather and Other Bands]]
+- [[P25 Radio]]
 - [[ADS-B Aircraft]]
 - [[LoRa Monitor]]
-- [[P25 Preview]]
 - [[POCSAG Pager Monitor]]
-- [[Settings]]
+- [[Wi-Fi Survey]]
 - [[RF Lab]]
+- [[Settings]]
 - [[RTL-SDR Driver]]
-- [[Serial Command Reference]]
 - [[Troubleshooting]]
+- [[Screenshot Catalog]]
+
+### Advanced
+
+- [[Serial Command Reference]]
 
 ### Project
 

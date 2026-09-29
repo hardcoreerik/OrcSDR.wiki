@@ -3,7 +3,7 @@
 **Transport:** native ESP32-P4 USB Serial/JTAG (`COM17` on the reference bench;
 the COM number is not a device identity), 8N1, line-terminated (`\n`). Examples
 use 115200 for compatibility; see the native-USB note below.
-**Firmware:** current `main` at `427c8c6`; the authoritative parsers are
+**Firmware:** this is a historical command snapshot from `main` at `427c8c6`, not a verified complete reference for v0.3.0-beta.1. Run `RTL_HELP` on your own device before scripting a command. The authoritative parsers are
 [`main.cpp`](https://github.com/hardcoreerik/OrcSDR/blob/main/apps/orcsdr-tab5/ui/main.cpp),
 [`rf_lab.cpp`](https://github.com/hardcoreerik/OrcSDR/blob/main/apps/orcsdr-tab5/ui/rf_lab.cpp),
 and [`rf_visualizer.cpp`](https://github.com/hardcoreerik/OrcSDR/blob/main/apps/orcsdr-tab5/ui/rf_visualizer.cpp).
