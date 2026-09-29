@@ -13,7 +13,7 @@ Applies to the published [v0.3.0-beta.1 release](https://github.com/hardcoreerik
 
 ## Home gain panel
 
-Tap the **GAIN** box on Home. FM and AM offer SMART; other supported paths offer tuner AGC. Manual gain uses the attached receiver's steps, so positions differ between dongles. Controls depend on the receiver and active frequency route. The current Home gain capture remains local because its header shows a private network address; the live FM and AM pictures show their gain controls.
+Tap the **GAIN** box on Home. FM and AM offer SMART; other supported paths offer tuner AGC. Manual gain uses the attached receiver's steps, so positions differ between dongles. Controls depend on the receiver and active frequency route. The [[Home]] guide shows the gain panel on the device; the live [[FM Radio]] and [[AM Radio]] pictures show their own gain controls.
 
 On FM/AM, SMART starts at low gain, checks signal level and clipping, and increases gain while selecting a level. After selection it can reduce gain when clipping appears. It is not continuous upward tracking of fading signals. Switching to MANUAL keeps the current gain; moving the slider sets a fixed gain and stops SMART. FM SMART remains enabled across a normal retune and selects again.
 

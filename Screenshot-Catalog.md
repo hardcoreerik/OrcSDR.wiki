@@ -4,9 +4,9 @@ The 94 PNGs were captured from the Tab5 at 1280 × 720, after five seconds on ea
 
 **Live** means a live device view; it does not claim a successful decode, audible reception or package acceptance. **Demo** means the firmware populated an illustrative state. The raw capture set and full provenance index remain local. SHA-256 values below identify the copied PNG bytes; no image was retouched.
 
-Screens containing saved Wi-Fi names, nearby network identifiers, local addresses or precise receiver coordinates were held back. Two identifier-free Wi-Fi Survey views and a clearly marked demo Connectivity overlay are included. The special-build Firmware & Updates screen was held back because its update-image status could differ from the release. This is why some pages use text instead of a new image.
+Screens containing saved Wi-Fi names, nearby network identifiers or precise receiver coordinates were held back. The Home captures are included for orientation; their status bar shows only this device's private LAN address, with no password or public endpoint. Two identifier-free Wi-Fi Survey views and a clearly marked demo Connectivity overlay are also included. The special-build Firmware & Updates screen was held back because its update-image status could differ from the release.
 
-The guides link **78 reviewed PNGs**; **16 captures remain local**. Start with [[Home]], [[Getting Started]] and [[Gain and Shared Controls]], then open the guide for the dashboard you use. The inventory below is for tracing a particular screen or verifying an image hash.
+The guides link **80 reviewed PNGs**; **14 captures remain local**. Start with [[Home]], [[Getting Started]] and [[Gain and Shared Controls]], then open the guide for the dashboard you use. The inventory below is for tracing a particular screen or verifying an image hash.
 
 ## Complete capture inventory
 
@@ -42,8 +42,8 @@ The guides link **78 reviewed PNGs**; **16 captures remain local**. Start with [
 | `fm.settings` | live | [view](images/v0.3.0-beta.1/fm-settings.png) | `ca6bbdfdc41757a2b9af374879ee89a0b94244186ad5406f265b2c236e0e437f` |
 | `fm.spectrum` | live | [view](images/v0.3.0-beta.1/fm-spectrum.png) | `575de7990db7ba28033019559cd67c20e30e795151a278b63e8014ffbaa425dd` |
 | `fm.station-rds` | live | [view](images/v0.3.0-beta.1/fm-station-rds.png) | `d7e165f2cbdd0a85ec48eb1ab349a2aa5332cec715e3f00fd3673b59cacc1925` |
-| `home` | live | Held locally | `46061556c4cfd5adea69a08ff786c723bf8b8121bb8ded6f44a96847fcfe2dae` |
-| `home-gain` | live | Held locally | `fb7e5e1fce43b4244ab617fb7dd446af963056bbaaa258a6003e32fa90c9d030` |
+| `home` | live | [view](images/v0.3.0-beta.1/home.png) | `46061556c4cfd5adea69a08ff786c723bf8b8121bb8ded6f44a96847fcfe2dae` |
+| `home-gain` | live | [view](images/v0.3.0-beta.1/home-gain.png) | `fb7e5e1fce43b4244ab617fb7dd446af963056bbaaa258a6003e32fa90c9d030` |
 | `lora.map` | live | [view](images/v0.3.0-beta.1/lora-map.png) | `1e233a0c9b3cf0a808db8f4ec1f068f88c44d4a2c1e5e947fc8d09566df4100c` |
 | `lora.nodes` | live | [view](images/v0.3.0-beta.1/lora-nodes.png) | `a8f307bb81dcc10317d68b182b70e495653bd43e9225830c6a24ca2a904b3488` |
 | `lora.overview` | live | [view](images/v0.3.0-beta.1/lora-overview.png) | `f5c405b62b85f4cce10ae0d48b4854664f1a278765f1c5de8bcda05e3fa67762` |

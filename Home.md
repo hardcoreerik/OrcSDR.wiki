@@ -28,11 +28,23 @@ Home provides spectrum and waterfall, tuning controls, recent dashboards, Settin
 | [[RF Lab]] | Controls, measurements, records and visualizers |
 | [[Settings]] | Device settings, firmware status, data, maps and connectivity |
 
-See [[RTL-SDR Driver]], [[Troubleshooting]] and [[Screenshot Catalog]]. The current Home and gain captures show this device's local network address, so they remain local. An empty live screen is normal when no signal is present; a populated illustration is not reception evidence.
+See [[RTL-SDR Driver]], [[Troubleshooting]] and [[Screenshot Catalog]]. An empty live screen is normal when no signal is present; a populated illustration is not reception evidence.
 
 ## Screens on the Tab5
 
 These are actual 1280 × 720 Tab5 captures from 29 September 2026, using PNG-capable source `897c60a`. They show the interface, not proof of reception. **Live** and **demo** refer to capture mode; the source is newer than the published release binary. See [[Screenshot Catalog]] for file hashes and provenance.
+
+### Home (live, idle)
+
+![Actual Tab5 Home screen with recent dashboards, spectrum, tuning controls and Gain button](images/v0.3.0-beta.1/home.png)
+
+The selected mode was idle when this picture was taken, so the spectrum and waterfall are blank.
+
+### Home gain panel (live)
+
+![Actual Tab5 Home screen with the receiver gain panel open](images/v0.3.0-beta.1/home-gain.png)
+
+This example shows tuner AGC, manual gain and RTL AGC for the attached RTL V4. Available controls change with the receiver and band; see [[Gain and Shared Controls]].
 
 ### Dashboard menu · page 1 (live)
 
