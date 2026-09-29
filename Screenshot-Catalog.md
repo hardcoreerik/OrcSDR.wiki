@@ -1,5 +1,7 @@
 # Screenshot Catalog
 
+Read [[Documentation and Evidence]] before treating an image as evidence of firmware behavior or RF reception.
+
 The 94 PNGs were captured from the Tab5 at 1280 × 720, after five seconds on each page. They came from a local PNG-capable firmware build based on `origin/main` commit [`897c60a`](https://github.com/hardcoreerik/OrcSDR/commit/897c60a3d4941e90756db429794e6b0dafa43064). That commit contains the [v0.3.0-beta.1 release source](https://github.com/hardcoreerik/OrcSDR/releases/tag/v0.3.0-beta.1), but the capture build was **not** the published release binary. The published package was installed afterward.
 
 **Live** means a live device view; it does not claim a successful decode, audible reception or package acceptance. **Demo** means the firmware populated an illustrative state. The raw capture set and full provenance index remain local. SHA-256 values below identify the copied PNG bytes; no image was retouched.

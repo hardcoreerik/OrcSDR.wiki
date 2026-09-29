@@ -40,7 +40,7 @@ If the receiver is missing, audio is silent or a dashboard stays empty, start wi
 
 This guide describes the [published beta.1 package](https://github.com/hardcoreerik/OrcSDR/releases/tag/v0.3.0-beta.1). [[Screenshot Catalog]] records the separate capture build and image hashes. [PR #48](https://github.com/hardcoreerik/OrcSDR/pull/48) tracks the Home layout change; [PR #115](https://github.com/hardcoreerik/OrcSDR/pull/115) tracks the release. A merged PR establishes source history, not device or RF acceptance. See the [project status record](https://github.com/hardcoreerik/OrcSDR/blob/main/PROJECT_STATUS.md) for current verification boundaries.
 
-Reviewers can [clone the wiki Markdown](https://github.com/hardcoreerik/OrcSDR.wiki.git), follow its page links and inspect the cited PRs and permanent commits. The source repository is separate; cloning OrcSDR alone does not include these wiki pages.
+Reviewers can start with [[Documentation and Evidence]], then [clone the wiki Markdown](https://github.com/hardcoreerik/OrcSDR.wiki.git), follow its page links and inspect the cited PRs and permanent commits. The source repository is separate; cloning OrcSDR alone does not include these wiki pages.
 
 ## Screens on the Tab5
 

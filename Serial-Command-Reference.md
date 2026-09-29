@@ -1,5 +1,7 @@
 # OrcSDR serial command reference
 
+For release and hardware evidence boundaries, see [[Documentation and Evidence]].
+
 **Transport:** native ESP32-P4 USB Serial/JTAG (`COM17` on the reference bench;
 the COM number is not a device identity), 8N1, line-terminated (`\n`). Examples
 use 115200 for compatibility; see the native-USB note below.
