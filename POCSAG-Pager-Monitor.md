@@ -6,6 +6,10 @@ The populated pictures and test results below document an earlier controlled tes
 > tested POCSAG 1200 transmission at 433.920 MHz. Field reception depends on
 > local paging systems, modulation, signal quality, and applicable regulations.
 
+## First use
+
+Choose a frequency and baud rate appropriate to a local, authorized signal, attach a suitable antenna, and watch Signal before expecting messages on Live. The controlled test pictured below is historical; current empty screenshots do not demonstrate a fresh decode.
+
 ## Monitor views
 
 The monitor keeps the receiver state, newest message, recent-session inbox,
@@ -165,3 +169,7 @@ These current empty-state captures differ from the older controlled-transmission
 ### Session (live)
 
 ![Session view on Tab5, live capture](images/v0.3.0-beta.1/pocsag-session.png)
+
+## Development and verification
+
+[PR #63: offset-signal decoding and monitor](https://github.com/hardcoreerik/OrcSDR/pull/63) records the implementation. The controlled 1200-baud result below is a specific test, not broad field acceptance. The [published release](https://github.com/hardcoreerik/OrcSDR/releases/tag/v0.3.0-beta.1) identifies the installed package. A merged PR or source test alone does not establish live reception on every setup. Screenshots from the later capture build are identified in [[Screenshot Catalog]].

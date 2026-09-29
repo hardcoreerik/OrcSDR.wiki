@@ -8,12 +8,10 @@ use 115200 for compatibility; see the native-USB note below.
 [`rf_lab.cpp`](https://github.com/hardcoreerik/OrcSDR/blob/main/apps/orcsdr-tab5/ui/rf_lab.cpp),
 and [`rf_visualizer.cpp`](https://github.com/hardcoreerik/OrcSDR/blob/main/apps/orcsdr-tab5/ui/rf_visualizer.cpp).
 
-This is the human/AI-facing control surface for the Tab5 radio — everything
-needed to tune, scan, monitor telemetry, and pull files off the device
-without touching the touchscreen. It's the same protocol the physical UI
-itself drives internally (touch handlers call the same underlying functions
-these commands do), so anything scriptable here is exactly what the device
-is already doing live.
+This historical reference documents a serial control and diagnostic surface for
+the Tab5. Its commands may differ from the published release. Use `RTL_HELP` on
+your installed device and verify each command before automating it; the
+touchscreen and serial parser can change independently.
 
 Send one command per line. Most commands reply with one or more lines
 prefixed by the command's own name (e.g. `RTL_TUNE ...` replies

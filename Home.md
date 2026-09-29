@@ -4,7 +4,7 @@ For the published [v0.3.0-beta.1 release](https://github.com/hardcoreerik/OrcSDR
 
 OrcSDR turns an M5Stack Tab5 and a supported RTL-SDR into a portable, receive-only radio. Start with a suitable antenna and a familiar FM station.
 
-## Start here
+## Start
 
 1. Follow [[Getting Started]] for the published package and setup.
 2. Finish startup checks, acknowledge OK, and open FM Radio from Home.
@@ -12,6 +12,8 @@ OrcSDR turns an M5Stack Tab5 and a supported RTL-SDR into a portable, receive-on
 4. Read [[Gain and Shared Controls]] before changing RF gain.
 
 Home provides spectrum and waterfall, tuning controls, recent dashboards, Settings and the GAIN panel. Tap **ALL DASHBOARDS** to see the full menu shown below; use **NEXT** to reach its second page. A shortcut does not guarantee complete decoding support on every band.
+
+## Use a dashboard
 
 | Dashboard | Purpose |
 | --- | --- |
@@ -29,6 +31,16 @@ Home provides spectrum and waterfall, tuning controls, recent dashboards, Settin
 | [[Settings]] | Device settings, firmware status, data, maps and connectivity |
 
 See [[RTL-SDR Driver]], [[Troubleshooting]] and [[Screenshot Catalog]]. An empty live screen is normal when no signal is present; a populated illustration is not reception evidence.
+
+## Solve a problem
+
+If the receiver is missing, audio is silent or a dashboard stays empty, start with [[Troubleshooting]]. Include your release, receiver, antenna and the relevant screen when [reporting an issue](https://github.com/hardcoreerik/OrcSDR/issues/new).
+
+## Technical reference and verification
+
+This guide describes the [published beta.1 package](https://github.com/hardcoreerik/OrcSDR/releases/tag/v0.3.0-beta.1). [[Screenshot Catalog]] records the separate capture build and image hashes. [PR #48](https://github.com/hardcoreerik/OrcSDR/pull/48) tracks the Home layout change; [PR #115](https://github.com/hardcoreerik/OrcSDR/pull/115) tracks the release. A merged PR establishes source history, not device or RF acceptance. See the [project status record](https://github.com/hardcoreerik/OrcSDR/blob/main/PROJECT_STATUS.md) for current verification boundaries.
+
+Reviewers can [clone the wiki Markdown](https://github.com/hardcoreerik/OrcSDR.wiki.git), follow its page links and inspect the cited PRs and permanent commits. The source repository is separate; cloning OrcSDR alone does not include these wiki pages.
 
 ## Screens on the Tab5
 

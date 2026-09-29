@@ -9,6 +9,10 @@ RF Lab exposes the same live analyzer used by OrcSDR. It is useful when you
 need more than a listening dashboard: compare signal conditions, make a short
 recording, or investigate transport health.
 
+## First use
+
+Establish that FM reception works, open **RF Lab → Live**, and confirm the source is live before interpreting measurements. Save a short record to SD only when needed; these readings are relative until calibrated.
+
 ## Live view
 
 The **Live** page shows spectrum and waterfall plus the strongest signal,
@@ -135,3 +139,7 @@ The four RF Lab pages come first, followed by its visualizers.
 ### Audio Spectrum (live)
 
 ![Audio Spectrum view on Tab5, live capture](images/v0.3.0-beta.1/visualizer-audiospec.png)
+
+## Development and verification
+
+[PR #29: RF Lab dashboard](https://github.com/hardcoreerik/OrcSDR/pull/29) records the integrated bench. It does not establish calibrated RF measurements. The [published release](https://github.com/hardcoreerik/OrcSDR/releases/tag/v0.3.0-beta.1) identifies the installed package. A merged PR or source test alone does not establish live reception on every setup. Screenshots from the later capture build are identified in [[Screenshot Catalog]].

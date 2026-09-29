@@ -4,6 +4,10 @@ Applies to the published [v0.3.0-beta.1 release](https://github.com/hardcoreerik
 
 **Phase I clear voice is verified on tested systems. Wider compatibility remains work in progress. Phase II voice audio is not implemented.**
 
+## First use
+
+Choose or import a local system in **Systems**, return to Monitor, then use **SURVEY** to find control-channel candidates. Wait for sync before expecting talkgroup activity. Only clear Phase I voice is supported for listening; Phase II voice audio is unavailable.
+
 ## Start monitoring
 
 1. Open **Systems** and select or import a local profile. A clean installation assumes no particular city or system.
@@ -49,3 +53,7 @@ These are actual 1280 × 720 Tab5 captures from 29 September 2026, using PNG-cap
 ### Rf Health (live)
 
 ![Rf Health view on Tab5, live capture](images/v0.3.0-beta.1/p25-rf-health.png)
+
+## Development and verification
+
+[PR #8: P25 dashboard and Phase I receiver](https://github.com/hardcoreerik/OrcSDR/pull/8), [PR #52: encrypted voice handling](https://github.com/hardcoreerik/OrcSDR/pull/52), and [PR #57: Phase II foundation](https://github.com/hardcoreerik/OrcSDR/pull/57) distinguish implemented monitoring from unavailable Phase II audio. The [published release](https://github.com/hardcoreerik/OrcSDR/releases/tag/v0.3.0-beta.1) identifies the installed package. A merged PR or source test alone does not establish live reception on every setup. Screenshots from the later capture build are identified in [[Screenshot Catalog]].

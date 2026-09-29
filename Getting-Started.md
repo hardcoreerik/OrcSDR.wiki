@@ -33,3 +33,11 @@ For source builds, follow the native ESP-IDF [migration guide](https://github.co
 The release starts reception when a supported receiver is attached after startup. A dashboard opening does not prove the receiver can tune its band.
 
 See [[Gain and Shared Controls]], [[RTL-SDR Driver]] and [[Troubleshooting]].
+
+## What success looks like
+
+You can reach Home, open FM, hear a known local station and see activity on its spectrum. This checks a basic listening path with your receiver and antenna; it does not validate every dashboard or band. If any step fails, use [[Troubleshooting]] and record the exact screen and receiver.
+
+## Development and verification
+
+The [beta.1 release page](https://github.com/hardcoreerik/OrcSDR/releases/tag/v0.3.0-beta.1) is the source for the installer package. [PR #120](https://github.com/hardcoreerik/OrcSDR/pull/120) records its settings-preserving design, while [PR #118](https://github.com/hardcoreerik/OrcSDR/pull/118) records the M5Burner settings warning. Neither PR substitutes for checking the installed P4 and C6 versions on your device.

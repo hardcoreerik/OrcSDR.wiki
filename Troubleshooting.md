@@ -1,5 +1,7 @@
 # Troubleshooting
 
+This page starts with the published [beta.1 release](https://github.com/hardcoreerik/OrcSDR/releases/tag/v0.3.0-beta.1). Record your installed version before comparing a symptom to a later source change.
+
 Start with [[FM Radio]] and one strong local station. It is the fastest way to separate a general SDR or audio problem from a specialized feature problem.
 
 ## The SDR is not detected
@@ -43,3 +45,7 @@ Check the receiver, band and route. Direct sampling bypasses tuner gain; RTL AGC
 ## Reception pauses during Wi-Fi work
 
 Wi-Fi scans and catalog operations can pause reception. Finish the operation and check again before treating it as an RF fault.
+
+## Report or discuss a result
+
+If these checks do not resolve the problem, [open an issue](https://github.com/hardcoreerik/OrcSDR/issues/new) with your release, receiver model, antenna and band, exact steps, expected and observed result, and a relevant health-screen image. For setup questions, use [Discussions](https://github.com/hardcoreerik/OrcSDR/discussions). A screenshot, build log or merged PR does not by itself prove RF reception.

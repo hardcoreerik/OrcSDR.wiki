@@ -6,12 +6,16 @@ FM is the best first receiver to try. The live captures below show the real devi
 
 Open **FM** from Home to listen to broadcast radio. Your first goal is simple: hear one familiar station and see its peak on the spectrum.
 
+## First use
+
+Connect the receiver and a broadcast-FM antenna, open **FM Radio → Listen**, tune a familiar station, unmute and adjust volume. Start with SMART gain if available. If audio is absent, use [[Troubleshooting]] before trying another band.
+
 ## Listen
 
 ![FM Listen view on the Tab5](images/v0.3.0-beta.1/fm-listen.png)
 
-- **Step âˆ’ / Step +** moves one channel at a time.
-- **Seek âˆ’ / Seek +** looks for the next usable station.
+- **Step − / Step +** moves one channel at a time.
+- **Seek − / Seek +** looks for the next usable station.
 - **Enter frequency** opens the keypad when you know the station frequency.
 - Use the header volume control for speaker level.
 
@@ -23,7 +27,7 @@ Use **SMART** for automatic gain selection, or **MANUAL** and the slider for a f
 
 ![FM Spectrum view on the Tab5](images/v0.3.0-beta.1/fm-spectrum.png)
 
-The spectrum shows signals near the tuned station. Tap a visible peak to tune to it. Use span âˆ’ / + to zoom out or in.
+The spectrum shows signals near the tuned station. Tap a visible peak to tune to it. Use span − / + to zoom out or in.
 
 ## Read station information
 
@@ -45,4 +49,8 @@ Use FM Settings for sound, step size, filter bandwidth, spectrum graphics, and r
 
 ## Next: make it yours
 
-Try one station you know, then use the spectrum to find a new one nearby. If you get a great resultâ€”or need helpâ€”[share your setup, antenna, location, and a screenshot](https://github.com/hardcoreerik/OrcSDR/issues/new).
+Try one station you know, then use the spectrum to find a new one nearby. If you get a great result—or need help—[share your setup, antenna, location, and a screenshot](https://github.com/hardcoreerik/OrcSDR/issues/new).
+
+## Development and verification
+
+[PR #7: FM dashboard](https://github.com/hardcoreerik/OrcSDR/pull/7) records the initial screen; [PR #19: FM RDS and audio fixes](https://github.com/hardcoreerik/OrcSDR/pull/19) and [PR #113: gain and FM fixes](https://github.com/hardcoreerik/OrcSDR/pull/113) record later behavior. The [published release](https://github.com/hardcoreerik/OrcSDR/releases/tag/v0.3.0-beta.1) identifies the installed package. A merged PR or source test alone does not establish live reception on every setup. Screenshots from the later capture build are identified in [[Screenshot Catalog]].

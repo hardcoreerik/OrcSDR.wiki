@@ -1,8 +1,12 @@
-### OrcSDR
+### Start
 
 - [[Home]]
 - [[Getting Started]]
 - [[Gain and Shared Controls]]
+- [[Screenshot Catalog]]
+
+### Use a dashboard
+
 - [[FM Radio]]
 - [[AM Radio]]
 - [[Shortwave]]
@@ -15,16 +19,17 @@
 - [[Wi-Fi Survey]]
 - [[RF Lab]]
 - [[Settings]]
-- [[RTL-SDR Driver]]
+
+### Solve a problem
+
 - [[Troubleshooting]]
-- [[Screenshot Catalog]]
+- [Report a problem](https://github.com/hardcoreerik/OrcSDR/issues/new)
+- [Ask the community](https://github.com/hardcoreerik/OrcSDR/discussions)
 
-### Advanced
+### Technical reference
 
+- [[RTL-SDR Driver]]
 - [[Serial Command Reference]]
-
-### Project
-
+- [Project status](https://github.com/hardcoreerik/OrcSDR/blob/main/PROJECT_STATUS.md)
 - [Source code](https://github.com/hardcoreerik/OrcSDR)
-- [User guide](https://hardcoreerik.github.io/OrcSDR/)
 - [Releases](https://github.com/hardcoreerik/OrcSDR/releases)

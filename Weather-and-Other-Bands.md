@@ -2,6 +2,10 @@
 
 Applies to the published [v0.3.0-beta.1 release](https://github.com/hardcoreerik/OrcSDR/releases/tag/v0.3.0-beta.1). Device screenshots below came from a PNG-capable build based on later `main` source; see [[Screenshot Catalog]].
 
+## First use
+
+Start with a working FM setup, then choose **Weather** and a local NOAA channel with a suitable VHF antenna. For Airband, Marine, and Satellite, read the route limitations below before expecting voice or decoding.
+
 ## NOAA Weather
 
 Open **WEATHER**, select a local NOAA weather channel and adjust volume. Reception uses narrow FM. Shared Radio, Scope and Capture views provide tuning, signal display and post-demodulated audio capture. Use a suitable VHF antenna; current-release RF acceptance remains unverified.
@@ -63,3 +67,7 @@ These are actual 1280 × 720 Tab5 captures from 29 September 2026, using PNG-cap
 ### Capture (live)
 
 ![Capture view on Tab5, live capture](images/v0.3.0-beta.1/browse-capture.png)
+
+## Development and verification
+
+[Published beta.1 release](https://github.com/hardcoreerik/OrcSDR/releases/tag/v0.3.0-beta.1) identifies the package. The [feature-status record](https://github.com/hardcoreerik/OrcSDR/blob/main/docs/user-guide/feature-status.md) separates implemented routes from unverified RF behavior; it may describe later source state. The [published release](https://github.com/hardcoreerik/OrcSDR/releases/tag/v0.3.0-beta.1) identifies the installed package. A merged PR or source test alone does not establish live reception on every setup. Screenshots from the later capture build are identified in [[Screenshot Catalog]].

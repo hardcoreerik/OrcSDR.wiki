@@ -11,3 +11,7 @@ See [[Gain and Shared Controls]] for SMART, tuner AGC, manual gain and RTL AGC. 
 RF Lab distinguishes requested and applied tuner bandwidth. A queued request is not proof of completion. Higher acquisition rates do not automatically provide audio at those rates; normal FM audio remains at 2.4 MS/s.
 
 The driver is a separately maintained clean-room ESP-IDF component. See the [pinned integration contract](https://github.com/hardcoreerik/OrcSDR/blob/1d1bf64bce9d874b1b58ae9690ea9c6540b69ab6/docs/API_ESP_RTL_SDR.md) and [release notes](https://github.com/hardcoreerik/OrcSDR/releases/tag/v0.3.0-beta.1) for evidence and limitations.
+
+## Development and verification
+
+[PR #115](https://github.com/hardcoreerik/OrcSDR/pull/115) records the beta.1 package and driver pin. [PR #113](https://github.com/hardcoreerik/OrcSDR/pull/113) records the gain and CB route changes. [PR #121](https://github.com/hardcoreerik/OrcSDR/pull/121) discusses V4L package results; verify its timing and scope before applying those results to another build or receiver. See [[Gain and Shared Controls]] for operating instructions.

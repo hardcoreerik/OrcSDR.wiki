@@ -25,6 +25,10 @@ LoRa packet capture and Meshtastic interpretation depend on the selected spreadi
 
 The five current views appear below. They were empty of verified traffic during this capture, which is not a decoder failure by itself.
 
+## First use
+
+Fit an antenna for the local LoRa band, select the region and channel parameters, then start monitoring on Overview. Check Traffic for received packets; an empty Nodes or Map view is normal until usable data arrives.
+
 ## Screens on the Tab5
 
 These are actual 1280 × 720 Tab5 captures from 29 September 2026, using PNG-capable source `897c60a`. They show the interface, not proof of reception. **Live** and **demo** refer to capture mode; the source is newer than the published release binary. See [[Screenshot Catalog]] for file hashes and provenance.
@@ -48,3 +52,7 @@ These are actual 1280 × 720 Tab5 captures from 29 September 2026, using PNG-cap
 ### Rf Health (live)
 
 ![Rf Health view on Tab5, live capture](images/v0.3.0-beta.1/lora-rf-health.png)
+
+## Development and verification
+
+[PR #18: native Meshtastic decoder](https://github.com/hardcoreerik/OrcSDR/pull/18) and [PR #91: decoder validation](https://github.com/hardcoreerik/OrcSDR/pull/91) record the implementation and refinement. The [published release](https://github.com/hardcoreerik/OrcSDR/releases/tag/v0.3.0-beta.1) identifies the installed package. A merged PR or source test alone does not establish live reception on every setup. Screenshots from the later capture build are identified in [[Screenshot Catalog]].

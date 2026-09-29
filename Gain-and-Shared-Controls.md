@@ -11,6 +11,10 @@ Applies to the published [v0.3.0-beta.1 release](https://github.com/hardcoreerik
 | **AUDIO BOOST** on Shortwave | Gain after demodulation; does not increase RF sensitivity |
 | **Volume / mute** | Speaker output level and whether audio is heard |
 
+## First use
+
+On a familiar FM station, try **SMART** first. If the audio distorts, lower manual RF gain and compare; adjust speaker volume separately. A disabled tuner-gain control on a direct-sampling route is expected.
+
 ## Home gain panel
 
 Tap the **GAIN** box on Home. FM and AM offer SMART; other supported paths offer tuner AGC. Manual gain uses the attached receiver's steps, so positions differ between dongles. Controls depend on the receiver and active frequency route. The [[Home]] guide shows the gain panel on the device; the live [[FM Radio]] and [[AM Radio]] pictures show their own gain controls.
@@ -46,3 +50,7 @@ These are actual 1280 × 720 Tab5 captures from 29 September 2026, using PNG-cap
 ### Wi-Fi password keyboard (demo)
 
 ![Wi-Fi password keyboard view on Tab5, demo capture](images/v0.3.0-beta.1/overlay-masked-keyboard.png)
+
+## Development and verification
+
+[PR #113: gain UI and receiver routing](https://github.com/hardcoreerik/OrcSDR/pull/113) records the shared controls. See the [beta.1 release](https://github.com/hardcoreerik/OrcSDR/releases/tag/v0.3.0-beta.1) for the packaged driver version. The [published release](https://github.com/hardcoreerik/OrcSDR/releases/tag/v0.3.0-beta.1) identifies the installed package. A merged PR or source test alone does not establish live reception on every setup. Screenshots from the later capture build are identified in [[Screenshot Catalog]].

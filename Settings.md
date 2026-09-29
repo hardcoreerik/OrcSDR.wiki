@@ -12,6 +12,10 @@ The demo image below illustrates Wi-Fi scanning without exposing a real network.
 
 Settings is where you change device-wide preferences.
 
+## First use
+
+Open **Settings** from Home. For a first install, check **Firmware and Updates** for P4/C6 status before changing receiver defaults. Use [[Getting Started]] for the settings-preserving Windows installer.
+
 ## Connectivity
 
 Use Connectivity for saved Wi-Fi networks and connection status. Keep radio reception separate from Wi-Fi troubleshooting: a Wi-Fi problem should not be mistaken for an SDR problem.
@@ -53,3 +57,7 @@ System shows power, charge, USB, build, uptime, network, and SD status. Treat re
 ## Next: tune the experience
 
 Start with location, volume, and display settings; then return to FM or ADS-B and confirm the change does what you expected. [Share a screenshot and the setting you changed](https://github.com/hardcoreerik/OrcSDR/issues/new) if something is confusing or especially useful.
+
+## Development and verification
+
+[PR #120: settings-safe installer](https://github.com/hardcoreerik/OrcSDR/pull/120) and [PR #118: M5Burner settings wording](https://github.com/hardcoreerik/OrcSDR/pull/118) support the installation guidance. The held-back captures are listed in [[Screenshot Catalog]]. The [published release](https://github.com/hardcoreerik/OrcSDR/releases/tag/v0.3.0-beta.1) identifies the installed package. A merged PR or source test alone does not establish live reception on every setup. Screenshots from the later capture build are identified in [[Screenshot Catalog]].
