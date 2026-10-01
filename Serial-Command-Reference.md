@@ -452,6 +452,16 @@ the existing dashboard handlers rather than duplicating touch-only state.
 the active 2.4 GHz analysis dashboard. It returns `RTL_RF24_PAGE_OK`, rejects
 values outside 0-4, and reports `dashboard_inactive` if that screen is not open.
 
+## Keyboard
+
+Commands for the M5Stack Tab5 Keyboard (added after v0.3.0-beta.1; see [[Keyboard]]).
+
+| Command | Auth | Reply |
+| --- | --- | --- |
+| `RTL_KEYBOARD STATUS` | no | `RTL_KEYBOARD_STATUS present=… firmware=… mode=… int_low=… keys=… dropped=… undecoded=… bus_errors=… attaches=… echo=… editor=…` then `RTL_KEYBOARD_FOCUS controls=<n> x= y= w= h= ring=<0\|1>` (the control that has the focus ring) |
+| `RTL_KEYBOARD ECHO 0\|1` | yes | Log every decoded key event to serial |
+| `RTL_KEYBOARD KEY <UP\|DOWN\|LEFT\|RIGHT\|ENTER\|ESC\|TAB\|SPACE\|BACKSPACE\|char>` | yes | `RTL_KEYBOARD_KEY_OK`; the key goes through the same routing as a typed one |
+
 ## RF Lab commands
 
 These commands drive the same test bench described in [[RF Lab]]. Only

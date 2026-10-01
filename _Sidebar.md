@@ -3,6 +3,7 @@
 - [[Home]]
 - [[Getting Started]]
 - [[Gain and Shared Controls]]
+- [[Keyboard]]
 - [[Screenshot Catalog]]
 
 ### Use a dashboard
