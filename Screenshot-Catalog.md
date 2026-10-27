@@ -2,7 +2,7 @@
 
 Read [[Documentation and Evidence]] before treating an image as evidence of firmware behavior or RF reception.
 
-The 94 PNGs were captured from the Tab5 at 1280 Ã— 720, after five seconds on each page. They came from a local PNG-capable firmware build based on `origin/main` commit [`897c60a`](https://github.com/hardcoreerik/OrcSDR/commit/897c60a3d4941e90756db429794e6b0dafa43064). That commit contains the [v0.3.0-beta.1 release source](https://github.com/hardcoreerik/OrcSDR/releases/tag/v0.3.0-beta.1), but the capture build was **not** the published release binary. The published package was installed afterward.
+The 94 PNGs were captured from the Tab5 at 1280 Ãƒâ€” 720, after five seconds on each page. They came from a local PNG-capable firmware build based on `origin/main` commit [`897c60a`](https://github.com/hardcoreerik/OrcSDR/commit/897c60a3d4941e90756db429794e6b0dafa43064). That commit contains the [v0.3.0-beta.1 release source](https://github.com/hardcoreerik/OrcSDR/releases/tag/v0.3.0-beta.1), but the capture build was **not** the published release binary. The published package was installed afterward.
 
 **Live** means a live device view; it does not claim a successful decode, audible reception or package acceptance. **Demo** means the firmware populated an illustrative state. The raw capture set and full provenance index remain local. SHA-256 values below identify the copied PNG bytes; no image was retouched.
 
@@ -10,7 +10,7 @@ Screens containing saved Wi-Fi names, nearby network identifiers or precise rece
 
 The guides link **80 reviewed PNGs**; **14 captures remain local**. Start with [[Home]], [[Getting Started]] and [[Gain and Shared Controls]], then open the guide for the dashboard you use. The inventory below is for tracing a particular screen or verifying an image hash.
 
-## FT8 and ACARS — October 26, 2026
+## FT8 and ACARS â€” October 26, 2026
 
 Eight unmodified device PNGs are documented in [[FT8 Receiver]] and [[ACARS Monitor]]. These were captured using the serial `FT8 SNAP` PNG command after the user installed v0.5.0-beta.1 through WebBurner. The image hashes identify the exact published bytes; they do not independently establish firmware identity or RF-source provenance.
 
@@ -24,6 +24,17 @@ Eight unmodified device PNGs are documented in [[FT8 Receiver]] and [[ACARS Moni
 | ACARS Monitor: Aircraft list | [PNG](images/2026-10-26/acars-aircraft.png) | `db98235da00896ee71c8eb33e7273ece2499c08f51158ae7e4c5c036813f3f00` |
 | ACARS Monitor: Receiver activity | [PNG](images/2026-10-26/acars-activity.png) | `4addc1513388cc4c01ec6ed2885712ed581b79f6cc300d82ae2a66fa929cd045` |
 | ACARS Monitor: Message detail | [PNG](images/2026-10-26/acars-message.png) | `1059acfb07041e17e51f752dee0eefe41bd69a5fe287e0f8f3cccc00896bde16` |
+
+## SSTV — October 26, 2026
+
+Four unmodified device PNGs are documented in [[SSTV Receiver]], using a cabled Pluto Robot36 sample. They show tuning, the retained completed picture, saved images and setup; no screenshot of the partially drawn image is included. The RF level was not freshly measured.
+
+| Screen | Image | SHA-256 |
+| --- | --- | --- |
+| SSTV: Tune and inspect the signal | [PNG](images/2026-10-26/sstv-tune.png) | `8eadedc26da1471360b4b562ef1ddbf02fc4149a9097ef734a2618a8cef2b889` |
+| SSTV: View the received picture | [PNG](images/2026-10-26/sstv-receive.png) | `cedbb31ab1c4e865859e70ffe4c30ca593971f0b14822aa9a5b4bd95548fb2ca` |
+| SSTV: Browse received images | [PNG](images/2026-10-26/sstv-images.png) | `5f256ee1113c84f906d1cab86458ecd8b987b50f3aa80991490e8747787fec10` |
+| SSTV: Configure detection and storage | [PNG](images/2026-10-26/sstv-setup.png) | `985ffa34a8510abe84a83cc4d0dd220b3706c6830fb9f3971e1bcda84ae8ab9e` |
 
 ## Complete capture inventory
 

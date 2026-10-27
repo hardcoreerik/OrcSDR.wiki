@@ -18,6 +18,7 @@
 - [[LoRa Monitor]]
 - [[FT8 Receiver]]
 - [[ACARS Monitor]]
+- [[SSTV Receiver]]
 - [[POCSAG Pager Monitor]]
 - [[Wi-Fi Survey]]
 - [[RF Lab]]
