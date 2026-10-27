@@ -19,6 +19,7 @@
 - [[FT8 Receiver]]
 - [[ACARS Monitor]]
 - [[SSTV Receiver]]
+- [[Dead Air]]
 - [[POCSAG Pager Monitor]]
 - [[Wi-Fi Survey]]
 - [[RF Lab]]

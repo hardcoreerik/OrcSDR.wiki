@@ -36,6 +36,19 @@ Four unmodified device PNGs are documented in [[SSTV Receiver]], using a cabled 
 | SSTV: Browse received images | [PNG](images/2026-10-26/sstv-images.png) | `5f256ee1113c84f906d1cab86458ecd8b987b50f3aa80991490e8747787fec10` |
 | SSTV: Configure detection and storage | [PNG](images/2026-10-26/sstv-setup.png) | `985ffa34a8510abe84a83cc4d0dd220b3706c6830fb9f3971e1bcda84ae8ab9e` |
 
+## Dead Air - October 26, 2026
+
+Six unmodified device captures illustrate [[Dead Air]]. No recorded events or clips are shown; ENV III is unavailable.
+
+| Screen | Image | SHA-256 |
+| --- | --- | --- |
+| dead-air-audio | [PNG](images/2026-10-26/dead-air-audio.png) | `06c00cc9c1c68f3001c9b20b1a8394f7df7dc660aed291753d28bc35601caa37` |
+| dead-air-environment | [PNG](images/2026-10-26/dead-air-environment.png) | `f30b5289599115356918b0e1951e550a0351e785a03bbef86cb44969d2d617dd` |
+| dead-air-events | [PNG](images/2026-10-26/dead-air-events.png) | `0ab7496b2762a8e09d852d61db82d0cd5718dc802d7e53c232a5b8fdfd84c972` |
+| dead-air-overview | [PNG](images/2026-10-26/dead-air-overview.png) | `a2f0a561f317862e9e5592e9e969b7543071056d6afa829ad909c082ebf1f389` |
+| dead-air-review | [PNG](images/2026-10-26/dead-air-review.png) | `f54164b8749a4c62dcff9749de487af3b180f2dd81f48a9b8b0e14a5f9186201` |
+| dead-air-spectrum | [PNG](images/2026-10-26/dead-air-spectrum.png) | `4b39a7fc1a8089bee6df8d9d97bce965c917984430419fed85a307450ed12eb2` |
+
 ## Complete capture inventory
 
 | Screen | Mode | Public image | SHA-256 |
