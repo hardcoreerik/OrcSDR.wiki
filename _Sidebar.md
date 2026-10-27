@@ -16,6 +16,8 @@
 - [[P25 Radio]]
 - [[ADS-B Aircraft]]
 - [[LoRa Monitor]]
+- [[FT8 Receiver]]
+- [[ACARS Monitor]]
 - [[POCSAG Pager Monitor]]
 - [[Wi-Fi Survey]]
 - [[RF Lab]]

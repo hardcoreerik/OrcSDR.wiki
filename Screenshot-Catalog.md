@@ -2,13 +2,28 @@
 
 Read [[Documentation and Evidence]] before treating an image as evidence of firmware behavior or RF reception.
 
-The 94 PNGs were captured from the Tab5 at 1280 × 720, after five seconds on each page. They came from a local PNG-capable firmware build based on `origin/main` commit [`897c60a`](https://github.com/hardcoreerik/OrcSDR/commit/897c60a3d4941e90756db429794e6b0dafa43064). That commit contains the [v0.3.0-beta.1 release source](https://github.com/hardcoreerik/OrcSDR/releases/tag/v0.3.0-beta.1), but the capture build was **not** the published release binary. The published package was installed afterward.
+The 94 PNGs were captured from the Tab5 at 1280 Ã— 720, after five seconds on each page. They came from a local PNG-capable firmware build based on `origin/main` commit [`897c60a`](https://github.com/hardcoreerik/OrcSDR/commit/897c60a3d4941e90756db429794e6b0dafa43064). That commit contains the [v0.3.0-beta.1 release source](https://github.com/hardcoreerik/OrcSDR/releases/tag/v0.3.0-beta.1), but the capture build was **not** the published release binary. The published package was installed afterward.
 
 **Live** means a live device view; it does not claim a successful decode, audible reception or package acceptance. **Demo** means the firmware populated an illustrative state. The raw capture set and full provenance index remain local. SHA-256 values below identify the copied PNG bytes; no image was retouched.
 
 Screens containing saved Wi-Fi names, nearby network identifiers or precise receiver coordinates were held back. The Home captures are included for orientation; their status bar shows only this device's private LAN address, with no password or public endpoint. Two identifier-free Wi-Fi Survey views and a clearly marked demo Connectivity overlay are also included. The special-build Firmware & Updates screen was held back because its update-image status could differ from the release.
 
 The guides link **80 reviewed PNGs**; **14 captures remain local**. Start with [[Home]], [[Getting Started]] and [[Gain and Shared Controls]], then open the guide for the dashboard you use. The inventory below is for tracing a particular screen or verifying an image hash.
+
+## FT8 and ACARS — October 26, 2026
+
+Eight unmodified device PNGs are documented in [[FT8 Receiver]] and [[ACARS Monitor]]. These were captured using the serial `FT8 SNAP` PNG command after the user installed v0.5.0-beta.1 through WebBurner. The image hashes identify the exact published bytes; they do not independently establish firmware identity or RF-source provenance.
+
+| Screen | Image | SHA-256 |
+| --- | --- | --- |
+| FT8 Receiver: Live reception | [PNG](images/2026-10-26/ft8-live.png) | `bd5f41e26cbdb341a9bea3e04a433a20161f19375aeffa12bf5ed039305f7b8f` |
+| FT8 Receiver: Decoded messages | [PNG](images/2026-10-26/ft8-decodes.png) | `663887247e3cad6d5f8325ec090a448d0215136f779834f144f2ee0fc5fd8f10` |
+| FT8 Receiver: Station map | [PNG](images/2026-10-26/ft8-map.png) | `9cd3592a9324c586908fbdd061a260b6948addce4791907fe44c9b04e96dacef` |
+| FT8 Receiver: Band hunter | [PNG](images/2026-10-26/ft8-hunter.png) | `434528b359e15a6824b2dd6afa1eaa0b1a6c750ac7c4116d0f115a8ee825d910` |
+| ACARS Monitor: Live messages | [PNG](images/2026-10-26/acars-live.png) | `a72e6e747c9a59699444d5322eca9317b6f259b7d288ce72acf05aa11504a180` |
+| ACARS Monitor: Aircraft list | [PNG](images/2026-10-26/acars-aircraft.png) | `db98235da00896ee71c8eb33e7273ece2499c08f51158ae7e4c5c036813f3f00` |
+| ACARS Monitor: Receiver activity | [PNG](images/2026-10-26/acars-activity.png) | `4addc1513388cc4c01ec6ed2885712ed581b79f6cc300d82ae2a66fa929cd045` |
+| ACARS Monitor: Message detail | [PNG](images/2026-10-26/acars-message.png) | `1059acfb07041e17e51f752dee0eefe41bd69a5fe287e0f8f3cccc00896bde16` |
 
 ## Complete capture inventory
 
