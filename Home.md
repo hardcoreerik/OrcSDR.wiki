@@ -22,6 +22,7 @@ Home provides spectrum and waterfall, tuning controls, recent dashboards, Settin
 | [[Shortwave]] | HF tuning, schedules, hunt, memories and logbook; experimental reception |
 | [[CB Radio]] | 40-channel AM/USB/LSB listening and scanning |
 | [[Weather and Other Bands]] | NOAA weather; Airband, Marine and Satellite limitations |
+| [[Digital Voice]] | DMR, NXDN and P25 Phase I scanner: discovery, scan, trunk following, names (development build) |
 | [[P25 Radio]] | Phase I monitoring and clear voice; Phase II audio unavailable |
 | [[ADS-B Aircraft]] | Live 1090 MHz broadcasts |
 | [[LoRa Monitor]] | Experimental LoRa/Meshtastic reception |

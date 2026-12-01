@@ -1,5 +1,7 @@
 # P25 Radio
 
+> **Update:** P25 now lives inside the [[Digital Voice]] dashboard (scanning, trunk following, names, setup). The standalone P25 screen described below was removed on `main` in [PR #271](https://github.com/hardcoreerik/OrcSDR/pull/271); this page describes the published v0.3.0-beta.1 behavior and the profile file format, which is still supported.
+
 Applies to the published [v0.3.0-beta.1 release](https://github.com/hardcoreerik/OrcSDR/releases/tag/v0.3.0-beta.1). Device screenshots below came from a PNG-capable build based on later `main` source; see [[Screenshot Catalog]].
 
 **Phase I clear voice is verified on tested systems. Wider compatibility remains work in progress. Phase II voice audio is not implemented.**

@@ -13,6 +13,7 @@
 - [[Shortwave]]
 - [[CB Radio]]
 - [[Weather and Other Bands]]
+- [[Digital Voice]]
 - [[P25 Radio]]
 - [[ADS-B Aircraft]]
 - [[LoRa Monitor]]

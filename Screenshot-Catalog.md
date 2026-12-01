@@ -25,6 +25,20 @@ Eight unmodified device PNGs are documented in [[FT8 Receiver]] and [[ACARS Moni
 | ACARS Monitor: Receiver activity | [PNG](images/2026-10-26/acars-activity.png) | `4addc1513388cc4c01ec6ed2885712ed581b79f6cc300d82ae2a66fa929cd045` |
 | ACARS Monitor: Message detail | [PNG](images/2026-10-26/acars-message.png) | `1059acfb07041e17e51f752dee0eefe41bd69a5fe287e0f8f3cccc00896bde16` |
 
+## Digital Voice — December 1, 2026
+
+Seven unmodified device PNGs are documented in [[Digital Voice]], captured from a development Tab5 on `main` source with a live RTL-SDR dongle and antenna on a local P25 system.
+
+| Screen | File | SHA-256 |
+| --- | --- | --- |
+| Digital Voice: Discover | [PNG](images/2026-12-01/dv-discover.png) | `51d811fb58d2862ccc02070bc7410cfcb24d871320a80d5aa6ce651ec5d6b1ad` |
+| Digital Voice: Scan | [PNG](images/2026-12-01/dv-scan.png) | `4e8c4962428dba356fd5b79c4c39e680ab4d464c82c14f2375b885006004a5ae` |
+| Digital Voice: Live | [PNG](images/2026-12-01/dv-live.png) | `581fadac7bd4d1f62d77e1d2ff60a2a09a5da0b39202451c0236844c49d37308` |
+| Digital Voice: Last heard | [PNG](images/2026-12-01/dv-last-heard.png) | `59bf4f346cc7c7c58dd8cfc6d1a17b77a54566b255b1ad764914ca459b7d024d` |
+| Digital Voice: Systems | [PNG](images/2026-12-01/dv-systems.png) | `77f3494f275095ea5c1922bb57dab1b49b63efd32a3d330a8a3d264f00c4d542` |
+| Digital Voice: Signal | [PNG](images/2026-12-01/dv-signal.png) | `6e347591d178ab1b3221398ec379fc0fb79e76f76066ae8914bcb7c9419809c4` |
+| Digital Voice: Setup | [PNG](images/2026-12-01/dv-setup.png) | `c3f67ae3be268a87311ff931317fc75d4fb845d124868fdb0b241160f07ab7fd` |
+
 ## SSTV — October 26, 2026
 
 Four unmodified device PNGs are documented in [[SSTV Receiver]], using a cabled Pluto Robot36 sample. They show tuning, the retained completed picture, saved images and setup; no screenshot of the partially drawn image is included. The RF level was not freshly measured.
