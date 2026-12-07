@@ -26,7 +26,7 @@ Home provides spectrum and waterfall, tuning controls, recent dashboards, Settin
 | [[P25 Radio]] | Phase I monitoring and clear voice; Phase II audio unavailable |
 | [[ADS-B Aircraft]] | Live 1090 MHz broadcasts |
 | [[LoRa Monitor]] | Experimental LoRa/Meshtastic reception |
-| [[POCSAG Pager Monitor]] | Messages, IDs, signal health and session history |
+| [[POCSAG Pager Monitor]] | POCSAG and FLEX paging: receiver modes, channel discovery, page inspector, SD logging |
 | [[Wi-Fi Survey]] | Access-point survey through the Tab5 wireless coprocessor |
 | [[RF Lab]] | Controls, measurements, records and visualizers |
 | [[Settings]] | Device settings, firmware status, data, maps and connectivity |

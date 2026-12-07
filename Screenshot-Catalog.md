@@ -39,6 +39,29 @@ Seven unmodified device PNGs are documented in [[Digital Voice]], captured from 
 | Digital Voice: Signal | [PNG](images/2026-12-01/dv-signal.png) | `6e347591d178ab1b3221398ec379fc0fb79e76f76066ae8914bcb7c9419809c4` |
 | Digital Voice: Setup | [PNG](images/2026-12-01/dv-setup.png) | `c3f67ae3be268a87311ff931317fc75d4fb845d124868fdb0b241160f07ab7fd` |
 
+## POCSAG / FLEX — December 7, 2026
+
+Captured over serial from a Tab5 running `main` `10258a54` (driver v0.99.0). Pager IDs, message content and local licence names are blacked out after capture; hashes are of the published files. Used in [[POCSAG Pager Monitor]].
+
+| Capture | File | SHA-256 |
+|---|---|---|
+| `01-live` | [view](images/pocsag-main/01-live.png) | `d022e266391f3ad392b8718adfed2a457458666fc8f80aed719c03679a26f9d0` |
+| `02-guide1` | [view](images/pocsag-main/02-guide1.png) | `9487b7ba31bb792c3faabf075d6d915b0c69010062f8341b9e7a2e8e351a916a` |
+| `03-guide2` | [view](images/pocsag-main/03-guide2.png) | `947a6374e10acb7eeb6da3e0ccf66616bd416b6b83538e6b0b61450cbd1bc9f2` |
+| `04-guide3` | [view](images/pocsag-main/04-guide3.png) | `9c5aad8d9faa7ba1b93184fc50edcdfb9b19c1a246805791b658a46683bc33a4` |
+| `05-pages` | [view](images/pocsag-main/05-pages.png) | `da3b0a08e1ae23e322615a8d55db72b542e6ae3853517ff712cac187483f8ee1` |
+| `06-channels` | [view](images/pocsag-main/06-channels.png) | `a38c7bdf23ce9df848aa72917164954911bd4cfadf046636bf930f32d8db8726` |
+| `07-capcodes` | [view](images/pocsag-main/07-capcodes.png) | `d0bad6974db9f4e624b786a3e4d630f3c1b394300fb3a962e833724b1b5f542a` |
+| `08-signal` | [view](images/pocsag-main/08-signal.png) | `b71b6e7a85b991ee2961a5c070dbc38c93c99a78c7d7fc6d0a39faeeb13228df` |
+| `09-channel-detail` | [view](images/pocsag-main/09-channel-detail.png) | `32aadb78162bdc632a2b08df5b13c24a34d0647d23c6ff2484816a43406bad68` |
+| `10-channels-931` | [view](images/pocsag-main/10-channels-931.png) | `a8f0a9f39fec4bba2d6cea70cb3ec80754bbedecf104e67fe93750bf800d963c` |
+| `11-keypad` | [view](images/pocsag-main/11-keypad.png) | `4513e8858bc3e281c63617b0f5c997aaca59baf5a99ddfa6929c2bf61f9843c6` |
+| `12-pages-inspector` | [view](images/pocsag-main/12-pages-inspector.png) | `c39da8431f2c6cdbd0e1b5388b85fd6bfb6f741b76c7b3694a74608f8ed921cf` |
+| `13-message-reader` | [view](images/pocsag-main/13-message-reader.png) | `8c67f75e429e2e0e125003245b171d64e38a609c864c60537fa665ffaa4dd0b1` |
+| `14-burst` | [view](images/pocsag-main/14-burst.png) | `8d13b1af9cce192611d537f731206223d53fa1a0e66ecbe8b5b492cac6a6b5b6` |
+| `15-watch` | [view](images/pocsag-main/15-watch.png) | `c4a35e776988bdf308d0e2d1d51925b02f81dd66e72be5bb6e525b0a832d573c` |
+| `16-scan` | [view](images/pocsag-main/16-scan.png) | `bbf05363f2b411c9a6494896e53a8e467b603260eecba6ac2f2da751578303e3` |
+
 ## SSTV — October 26, 2026
 
 Four unmodified device PNGs are documented in [[SSTV Receiver]], using a cabled Pluto Robot36 sample. They show tuning, the retained completed picture, saved images and setup; no screenshot of the partially drawn image is included. The RF level was not freshly measured.
