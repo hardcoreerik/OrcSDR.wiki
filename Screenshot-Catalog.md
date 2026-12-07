@@ -41,7 +41,7 @@ Seven unmodified device PNGs are documented in [[Digital Voice]], captured from 
 
 ## POCSAG / FLEX — December 7, 2026
 
-Captured over serial from a Tab5 running `main` `10258a54` (driver v0.99.0). Pager IDs, message content and local licence names are blacked out after capture; hashes are of the published files. Used in [[POCSAG Pager Monitor]].
+Captured over serial from a Tab5 running `main` (driver v0.99.0): `06`, `08`, `09`, `10`, `14`, `15` and `16` with the PR #290 text fixes, the rest at `10258a54`. Pager IDs, message content and local licence names are blacked out after capture; hashes are of the published files. Used in [[POCSAG Pager Monitor]].
 
 | Capture | File | SHA-256 |
 |---|---|---|
@@ -50,17 +50,17 @@ Captured over serial from a Tab5 running `main` `10258a54` (driver v0.99.0). Pag
 | `03-guide2` | [view](images/pocsag-main/03-guide2.png) | `947a6374e10acb7eeb6da3e0ccf66616bd416b6b83538e6b0b61450cbd1bc9f2` |
 | `04-guide3` | [view](images/pocsag-main/04-guide3.png) | `9c5aad8d9faa7ba1b93184fc50edcdfb9b19c1a246805791b658a46683bc33a4` |
 | `05-pages` | [view](images/pocsag-main/05-pages.png) | `da3b0a08e1ae23e322615a8d55db72b542e6ae3853517ff712cac187483f8ee1` |
-| `06-channels` | [view](images/pocsag-main/06-channels.png) | `a38c7bdf23ce9df848aa72917164954911bd4cfadf046636bf930f32d8db8726` |
+| `06-channels` | [view](images/pocsag-main/06-channels.png) | `0f6ca6d6cab18f22ad7b99de5a8d5ab296bec2275f81b3eb4b40b5e86da2c8a3` |
 | `07-capcodes` | [view](images/pocsag-main/07-capcodes.png) | `d0bad6974db9f4e624b786a3e4d630f3c1b394300fb3a962e833724b1b5f542a` |
-| `08-signal` | [view](images/pocsag-main/08-signal.png) | `b71b6e7a85b991ee2961a5c070dbc38c93c99a78c7d7fc6d0a39faeeb13228df` |
-| `09-channel-detail` | [view](images/pocsag-main/09-channel-detail.png) | `32aadb78162bdc632a2b08df5b13c24a34d0647d23c6ff2484816a43406bad68` |
-| `10-channels-931` | [view](images/pocsag-main/10-channels-931.png) | `a8f0a9f39fec4bba2d6cea70cb3ec80754bbedecf104e67fe93750bf800d963c` |
+| `08-signal` | [view](images/pocsag-main/08-signal.png) | `57e08bf5e8d097f0df49a25f7de9deaa9a2160fabcb27869a192a8f841faaefd` |
+| `09-channel-detail` | [view](images/pocsag-main/09-channel-detail.png) | `18eb094d9dc31b5f0ffa1536c01b467baea67c3cb19d9f2e26cacb0c29b8a2cf` |
+| `10-channels-931` | [view](images/pocsag-main/10-channels-931.png) | `103c83c6894bb812290d282c200280ea535041e77fb18d9d1b2507bccd9573e0` |
 | `11-keypad` | [view](images/pocsag-main/11-keypad.png) | `4513e8858bc3e281c63617b0f5c997aaca59baf5a99ddfa6929c2bf61f9843c6` |
 | `12-pages-inspector` | [view](images/pocsag-main/12-pages-inspector.png) | `c39da8431f2c6cdbd0e1b5388b85fd6bfb6f741b76c7b3694a74608f8ed921cf` |
 | `13-message-reader` | [view](images/pocsag-main/13-message-reader.png) | `8c67f75e429e2e0e125003245b171d64e38a609c864c60537fa665ffaa4dd0b1` |
-| `14-burst` | [view](images/pocsag-main/14-burst.png) | `8d13b1af9cce192611d537f731206223d53fa1a0e66ecbe8b5b492cac6a6b5b6` |
-| `15-watch` | [view](images/pocsag-main/15-watch.png) | `c4a35e776988bdf308d0e2d1d51925b02f81dd66e72be5bb6e525b0a832d573c` |
-| `16-scan` | [view](images/pocsag-main/16-scan.png) | `bbf05363f2b411c9a6494896e53a8e467b603260eecba6ac2f2da751578303e3` |
+| `14-burst` | [view](images/pocsag-main/14-burst.png) | `a2d5b3e1de0540875f5217589958d5b9588111a8804f5ec6b4c29cdf342c774f` |
+| `15-watch` | [view](images/pocsag-main/15-watch.png) | `1e857da8f5787e64a72f01a8d420aa4fe09d570a820aaa183355cda3435f1232` |
+| `16-scan` | [view](images/pocsag-main/16-scan.png) | `c6ebc943abb8ccd105942bc8578cd42f59779de660f8481f990002149975143e` |
 
 ## SSTV — October 26, 2026
 

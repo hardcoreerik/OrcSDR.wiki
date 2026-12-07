@@ -4,7 +4,7 @@ The pager monitor receives **POCSAG** (512, 1200 and 2400 bit/s) and **FLEX** (1
 
 > **Privacy and law.** Paging channels often carry other people's personal and medical information. In many places it is illegal to read, store or share traffic that is not addressed to you. Check the rules where you are, and do not publish what you receive. No third-party capcodes or message text appear on this page.
 
-**Source level:** `main` (merged in [PR #289](https://github.com/hardcoreerik/OrcSDR/pull/289)), with esp-rtl-sdr v0.99. This is newer than the last published release binary until a new release is cut.
+**Source level:** `main` (merged in [PR #289](https://github.com/hardcoreerik/OrcSDR/pull/289) and [PR #290](https://github.com/hardcoreerik/OrcSDR/pull/290)), with esp-rtl-sdr v0.99. This is newer than the last published release binary until a new release is cut.
 
 ## Quick start
 
@@ -68,6 +68,7 @@ The channel browser and monitoring-list editor.
 
 - Seven scopes: **LOCAL DB, WATCHLIST, 152/158 VHF, 454/462 UHF, 931 MHz, 929 MHz, INTL/HAM**.
 - Filters: **ALL, VERIFIED, ACTIVE, HIDDEN**, plus **FCC PAGING ONLY / ALL**, and **SORT**.
+- Tap **+** at the left of a row to watch that channel.
 - Tap a row to **Tune**, add to the **Watchlist**, **Rename**, add **Notes** or **Hide** it.
 
 **Local database.** A compact US FCC licence database is built into the firmware's data set. After you choose your area in Settings, nearby licensed paging transmitters (within 80 km) label channels and seed the list. A licence record says that someone may transmit there. It does not say that they are transmitting, or that the signal is paging you can decode.
@@ -80,7 +81,7 @@ Pager IDs seen on air, tied to the frequency they were heard on (**THIS FREQ / A
 
 ### SIGNAL
 
-The demodulator's own view: 2-FSK soft decisions, the codeword error-correction strip, the symbol lattice, and baud and polarity controls. With no lock, the plots show live noise, dimmed and tagged `NOISE`, so a stalled receiver is easy to tell from a quiet channel. **RECENT CODEWORDS** opens the activity view.
+The demodulator's own view: 2-FSK soft decisions, the codeword error-correction strip, the symbol lattice, and baud and polarity controls. With no lock, the plots show live noise, dimmed and tagged `NOISE`, so a stalled receiver is easy to tell from a quiet channel. Tapping **CODEWORDS (TAP)** opens the activity view.
 
 ## What the page labels mean
 
@@ -160,6 +161,7 @@ Five tabs, an in-app guide behind the **(i)** button, the channel detail popup, 
 - An auto-log retry never overwrites a replaced file, and a setting that cannot be saved is reported.
 - Serial inspector commands no longer draw over another screen; long replies are no longer cut off.
 - A failed receiver stop is retried, so a passing USB error cannot leave driver v0.99 stuck.
+- Overlapping text is gone: the CHANNELS hint no longer runs under **SCAN ALL**, channel names no longer touch the frequency, and the codeword panel title fits.
 
 ## Limits and what is not proven
 
@@ -170,7 +172,7 @@ Five tabs, an in-app guide behind the **(i)** button, the channel detail popup, 
 
 ## Screens
 
-These are 1280 x 720 captures from a Tab5 running `main` (commit `10258a54`, driver v0.99.0) on 7 December 2026, with an RTL-SDR Blog V3. Pager IDs, message content and local licence names are blacked out. The pictures show the interface; they are not a reception measurement.
+These are 1280 x 720 captures from a Tab5 running `main` (driver v0.99.0) on 7 December 2026, with an RTL-SDR Blog V3. The CHANNELS, channel details, WATCH, SCAN, BURST and SIGNAL screens include the PR #290 text fixes; the others were taken at commit `10258a54`, just before it. Pager IDs, message content and local licence names are blacked out. The pictures show the interface; they are not a reception measurement.
 
 ### LIVE
 
@@ -216,7 +218,7 @@ Tune, watch, rename, notes and hide for one channel.
 
 ### WATCH mode
 
-The pill reads WATCH 8 while the monitoring list is cycled.
+The monitoring list being cycled, with progress at the top. The pill reads HOLD here because a busy channel was being held; between holds it reads WATCH n.
 
 ![WATCH mode](images/pocsag-main/15-watch.png)
 
@@ -228,7 +230,7 @@ SCAN ALL walking the scope, with progress at the top.
 
 ### BURST mode
 
-The status line names the capture centre and the channel being decoded inside it. The pill reads HOLD because a channel was being held.
+The pill reads BURST 2.3M and the status line names the capture centre and how many channels are being watched.
 
 ![BURST mode](images/pocsag-main/14-burst.png)
 
