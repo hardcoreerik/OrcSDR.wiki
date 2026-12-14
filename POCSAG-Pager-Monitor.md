@@ -4,14 +4,71 @@ The pager monitor receives **POCSAG** (512, 1200 and 2400 bit/s) and **FLEX** (1
 
 > **Privacy and law.** Paging channels often carry other people's personal and medical information. In many places it is illegal to read, store or share traffic that is not addressed to you. Check the rules where you are, and do not publish what you receive. No third-party capcodes or message text appear on this page.
 
-**Source level:** `main` (merged in [PR #289](https://github.com/hardcoreerik/OrcSDR/pull/289) and [PR #290](https://github.com/hardcoreerik/OrcSDR/pull/290)), with esp-rtl-sdr v0.99. This is newer than the last published release binary until a new release is cut.
+**Applies to:** [OrcSDR v0.7.0](https://github.com/hardcoreerik/OrcSDR/releases/tag/v0.7.0). Operating instructions checked against the [released dashboard](https://github.com/hardcoreerik/OrcSDR/blob/v0.7.0/apps/orcsdr-tab5/ui/pocsag_dashboard.cpp), [receiver integration](https://github.com/hardcoreerik/OrcSDR/blob/v0.7.0/apps/orcsdr-tab5/ui/main.cpp) and [channel verifier](https://github.com/hardcoreerik/OrcSDR/blob/v0.7.0/apps/orcsdr-tab5/core/pocsag_verifier.cpp). Older releases may differ. Screenshots retain their original development-build provenance.
+
+[Quick start](#quick-start) · [Save channels](#configure-and-save-your-watchlist) · [Custom frequencies](#add-custom-frequencies) · [Troubleshooting](#troubleshooting) · [Maps](#data-and-maps) · [Guide rapide en français](#guide-rapide-en-français)
 
 ## Quick start
 
-1. Plug in the RTL-SDR and an antenna that suits the band (VHF about 150 MHz, UHF about 454 to 465 MHz, or 929/931 MHz).
-2. Open **POCSAG** from Home.
-3. Tune a channel with **KEYPAD**, or tap **DISCOVER** to search the channels listed for your area.
-4. Watch **SIGNAL** first: it shows whether anything is being demodulated before a page appears on **LIVE**.
+1. Connect a supported RTL-SDR and an antenna appropriate for your frequency.
+2. Open **POCSAG** from Home. Tap the **(i)** button for the three-page built-in guide.
+3. In **LIVE**, stop discovery or burst scanning if active, select **SINGLE**, open **KEYPAD**, enter the frequency in MHz and press **TUNE**.
+4. Open **SIGNAL**. Start with **BAUD RATE = AUTO** and **POLARITY = AUTO**. Look for sync, detected baud and valid codewords during an authorized test transmission.
+5. **PAGES** shows recent decoded pages. Once single-channel reception works, try **WATCH** or **SCAN ALL**.
+
+![Frequency keypad](images/pocsag-main/11-keypad.png)
+
+## Configure and save your watchlist
+
+The monitoring list is separate from the list of discovered or verified channels. Candidates do not need to be verified to be added to the watchlist.
+
+1. In **LIVE**, tap **EDIT** in MONITORING LIST, or open **CHANNELS**.
+2. Select the scope containing your frequencies. For custom non-US frequencies use **INTL/HAM** after preparing the SD profile below. Choose **ALL**, not VERIFIED or ACTIVE.
+3. Tap the **+** at the left of each desired row. It changes to an asterisk. You can also tap the row and use the watchlist control in CHANNEL DETAILS.
+4. Repeat for up to eight distinct frequencies. If full, tap an existing asterisk to remove that entry first. The **WATCHLIST** scope displays selected entries.
+5. Return to **LIVE**, check **MONITORING LIST (n / 8 CH)**, then press **WATCH (n)** to cycle the list. Tapping a frequency chip instead tunes that one frequency.
+6. Restart normally and reopen POCSAG to check that your selection persists.
+
+![CHANNELS: add frequencies using the plus control](images/pocsag-main/06-channels.png)
+
+![WATCH mode](images/pocsag-main/15-watch.png)
+
+**Do not press SAVE SD just to save the monitoring list.** Toggling a channel automatically attempts to write the list to internal nonvolatile settings and, when mounted, to the SD card. The firmware does not confirm every storage write; check after reboot if persistence matters.
+
+| Action | What is stored |
+|---|---|
+| CHANNELS: + / asterisk | Watchlist in internal settings and /orcsdr/pocsag_watchlist.cfg |
+| CHANNELS: SAVE SD | Channel metadata; verified frequencies merged into /orcsdr/pocsag_scan.cfg; verified records appended to /orcsdr/pocsag_verified.csv |
+| PAGES: SAVE SD | Manual page export to /orcsdr/pocsag_pages.csv |
+| PAGES: AUTO ON | Daily SD message log |
+
+**No verified channels yet** means no candidate met the verification criteria, not that the watchlist failed to save.
+
+## Add custom frequencies
+
+The built-in FCC database covers the United States. A missing international channel does not mean the receiver cannot tune it. Frequencies must be within the attached tuner's supported range.
+
+### Option A: Add candidates, then select on screen
+
+1. Shut down the Tab5 before removing the SD card; back up existing configuration files.
+2. On a computer, create or edit the plain-text file `/orcsdr/pocsag_scan.cfg` on the card. Use one known receive frequency per line in integer Hz or decimal MHz (use a period, not a comma). Example syntax:
+
+   ```text
+   # Local paging profile
+   173550000
+   ```
+
+   This is a syntax example, not a confirmed allocation or recommendation. Add your actual frequencies.
+3. Safely eject and reinstall the card, reboot, and open **CHANNELS → INTL/HAM → ALL**.
+4. Tap **+** beside each desired frequency. International presets may also appear; these are candidates, not confirmed activity.
+
+### Option B: Prepare the watchlist directly
+
+With the device powered off, back up and edit `/orcsdr/pocsag_watchlist.cfg` using the same plain-text frequency syntax, one per line, up to eight. Reboot, open **LIVE** and confirm the frequencies. **CHANNELS → WATCHLIST** shows those candidates.
+
+A usable SD watchlist takes precedence over internal settings. If no usable entries are found, the firmware tries the internal saved list, then default seeding (up to four). An empty file is not a reliable way to disable all monitoring. Candidate frequencies within 2.5 kHz can be treated as duplicates by the browser.
+
+[Frequency profile format and limits](https://github.com/hardcoreerik/OrcSDR/blob/v0.7.0/docs/POCSAG_FREQUENCY_PROFILES.md)
 
 ## Receiver modes
 
@@ -134,7 +191,44 @@ Most need an authenticated session. Status replies never include message text or
 
 The full list is in [the serial reference](https://github.com/hardcoreerik/OrcSDR/blob/main/docs/API_SERIAL_CLI.md).
 
-## What changed
+## Troubleshooting
+
+| Symptom | What to check |
+|---|---|
+| Another receiver decodes but OrcSDR shows nothing | Test SINGLE on exactly the same frequency, AUTO baud/polarity, no scanning or burst; compare reception during the same authorized test transmission. |
+| CAPCODES has entries but text looks wrong | An observed ID or sync does not establish a correct payload. Inspect SIGNAL for valid, corrected and uncorrectable codewords, baud and polarity. |
+| Accented characters or unreadable payload | Inspect an authorized test page in PAGES. LATIN-1 and WIN-1252 are byte-interpretation options, not guarantees of national POCSAG alphabet support. Keep AUTO as the baseline. Unreadable text is not proof of encryption. |
+| WATCH misses pages that SINGLE receives | The tuner hops among channels. Start with one channel, then add a few at a time. Eight channels may miss short bursts. BURST is limited to the capture block being visited. |
+| Cannot add a frequency | Select INTL/HAM or WATCHLIST as appropriate, choose ALL, check the file name and syntax, reboot after editing the SD. Remove an existing starred channel if full. |
+| Watchlist disappears after reboot | Check that the SD mounts and /orcsdr/pocsag_watchlist.cfg contains the expected entries. A usable SD list overrides internal settings. Back up before editing. |
+| SAVE SD says No verified channels yet | This is the verification export, not the monitoring-list save. Use the star controls for the watchlist. |
+
+For support, include firmware version, SDR model, SD mount status, mode, authorized test frequency, SIGNAL baud/polarity and counters, and the exact error. Compare both receivers on the same synthetic or authorized transmission where possible. Redact pager IDs, message content, private keys and personal information from screenshots or logs.
+
+## Data and maps
+
+**Settings → Data & Maps** lists optional data catalogs, not the offline geographic map archive. FAA aircraft/ATC, NOAA and FCC entries are predominantly US-oriented. **NOT PUBLISHED** is a catalog availability state, not a failed download.
+
+For geographic maps, connect Wi-Fi and insert a working SD card with sufficient space. Open **Settings → Data & Maps → LOCAL MAPS → GET MAPS → CHECK CATALOG**. Select **World regional detail - zoom 0-8**, then **DOWNLOAD/RESUME**. After installation, open **INSTALLED**, select the pack and press **USE THIS MAP**. The archive is approximately 543 MB (518 MiB), plus small metadata files.
+
+If the direct transfer fails, the [offline maps user guide](https://github.com/hardcoreerik/OrcSDR/blob/v0.7.0/docs/user-guide/offline-maps.md) explains resume/retry and manual installation. Download the matching PMTiles, manifest and checksum from the [global map release](https://github.com/hardcoreerik/OrcMaps/releases/tag/sha256/16adde0b4f67734535db6871b89949e68c7e1dabf1c34d2bd7bd23842a9e5991), verify the checksum and copy them directly into /orcmaps/ on the SD card. Reinsert the card, boot, open LOCAL MAPS, press RESCAN, select the map and USE THIS MAP.
+
+## Guide rapide en français
+
+Ce guide concerne OrcSDR v0.7.0. Les noms des boutons restent en anglais sur l'écran.
+
+1. Pour tester une fréquence connue, ouvrez POCSAG, arrêtez le balayage et choisissez **LIVE → SINGLE → KEYPAD**. Entrez votre fréquence en MHz, avec un point décimal, puis appuyez sur **TUNE**.
+2. Dans **SIGNAL**, sélectionnez **AUTO** pour BAUD RATE et POLARITY. Vérifiez la synchronisation, le débit détecté et les erreurs lors d'une transmission de test autorisée.
+3. Pour ajouter vos fréquences personnelles, éteignez le Tab5, sauvegardez la carte SD et créez le fichier texte /orcsdr/pocsag_scan.cfg. Écrivez une fréquence par ligne, en Hz ou en MHz. Par exemple, 173550000 représente 173.550 MHz. Ajoutez vos propres fréquences.
+4. Remettez la carte et redémarrez. Dans **CHANNELS → INTL/HAM → ALL**, appuyez sur **+** à gauche de chaque fréquence souhaitée. L'astérisque indique une fréquence sélectionnée. Vous pouvez en sélectionner huit au maximum.
+5. Retournez dans **LIVE**, vérifiez MONITORING LIST, puis appuyez sur **WATCH (n)**. La liste est enregistrée automatiquement dans la mémoire interne et, si possible, sur la carte SD. Vérifiez sa présence après redémarrage.
+6. **SAVE SD** dans CHANNELS enregistre les données de canaux et les fréquences vérifiées ; ce bouton n'est pas nécessaire pour enregistrer la liste de surveillance. Vous pouvez aussi préparer directement /orcsdr/pocsag_watchlist.cfg avec vos huit fréquences, une par ligne, appareil éteint.
+7. Pour les cartes : **Settings → Data & Maps → LOCAL MAPS → GET MAPS → CHECK CATALOG → DOWNLOAD/RESUME**. Sélectionnez la carte mondiale, puis après installation **INSTALLED → USE THIS MAP**. En cas d'échec, utilisez le [guide d'installation manuelle](https://github.com/hardcoreerik/OrcSDR/blob/v0.7.0/docs/user-guide/offline-maps.md). Les bases FAA/NOAA/FCC ne sont pas des cartes géographiques.
+8. Si le texte est illisible, testez une seule fréquence avec AUTO et comparez une même transmission de test autorisée sur les deux appareils. Les profils LATIN-1 et WIN-1252 de l'inspecteur ne garantissent pas la prise en charge de tous les alphabets POCSAG.
+
+Le bouton **(i)** ouvre le guide intégré en trois pages. En cas de problème, indiquez la version d'OrcSDR, le modèle de clé SDR, les paramètres SIGNAL et le message d'erreur exact. Masquez les identifiants et les messages privés avant de partager des captures.
+
+## What changed in the v0.7.0 development cycle
 
 ### Weak-signal POCSAG
 
